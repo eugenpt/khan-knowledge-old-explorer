@@ -247,7 +247,7 @@
       }
     ],
     "dep_count": 5,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 10,
@@ -271,7 +271,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 11,
@@ -307,7 +307,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 13,
@@ -389,7 +389,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 16,
@@ -452,7 +452,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 18,
@@ -547,7 +547,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 22,
@@ -660,7 +660,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 27,
@@ -684,7 +684,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 28,
@@ -879,7 +879,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 35,
@@ -1059,7 +1059,7 @@
       }
     ],
     "dep_count": 7,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 40,
@@ -1149,7 +1149,7 @@
       }
     ],
     "dep_count": 4,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 43,
@@ -1191,7 +1191,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 45,
@@ -1445,7 +1445,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 54,
@@ -1562,7 +1562,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 57,
@@ -1703,7 +1703,7 @@
       }
     ],
     "dep_count": 4,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 61,
@@ -1721,7 +1721,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 62,
@@ -1745,7 +1745,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 63,
@@ -1827,7 +1827,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 66,
@@ -1934,7 +1934,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 69,
@@ -1985,7 +1985,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 71,
@@ -2068,7 +2068,7 @@
       }
     ],
     "dep_count": 6,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 73,
@@ -2086,7 +2086,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 74,
@@ -2127,7 +2127,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 76,
@@ -2161,7 +2161,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 77,
@@ -2185,7 +2185,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 78,
@@ -2232,7 +2232,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 80,
@@ -2256,7 +2256,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 81,
@@ -2308,7 +2308,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 83,
@@ -2365,7 +2365,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 85,
@@ -2438,7 +2438,7 @@
       }
     ],
     "dep_count": 6,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 87,
@@ -2570,7 +2570,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 92,
@@ -2599,7 +2599,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 93,
@@ -2617,7 +2617,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 94,
@@ -2675,7 +2675,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 96,
@@ -2704,7 +2704,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 97,
@@ -2728,7 +2728,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 98,
@@ -2746,7 +2746,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 99,
@@ -2775,7 +2775,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 100,
@@ -2822,7 +2822,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 102,
@@ -2840,7 +2840,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 103,
@@ -2858,7 +2858,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 104,
@@ -2881,7 +2881,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 105,
@@ -2905,7 +2905,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 106,
@@ -2998,7 +2998,7 @@
       }
     ],
     "dep_count": 6,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 108,
@@ -3402,7 +3402,7 @@
       }
     ],
     "dep_count": 23,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 120,
@@ -3483,7 +3483,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 123,
@@ -3507,7 +3507,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 124,
@@ -3525,7 +3525,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 125,
@@ -3548,7 +3548,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 126,
@@ -3592,7 +3592,7 @@
       }
     ],
     "dep_count": 5,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 127,
@@ -3665,7 +3665,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 129,
@@ -3683,7 +3683,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 130,
@@ -3712,7 +3712,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 131,
@@ -3741,7 +3741,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 132,
@@ -3872,7 +3872,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 136,
@@ -3933,7 +3933,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 139,
@@ -3951,7 +3951,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 140,
@@ -4048,7 +4048,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 142,
@@ -4066,7 +4066,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 143,
@@ -4105,7 +4105,7 @@
       }
     ],
     "dep_count": 4,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 144,
@@ -4129,7 +4129,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 145,
@@ -4147,7 +4147,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 146,
@@ -4294,7 +4294,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 152,
@@ -4318,7 +4318,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 153,
@@ -4342,7 +4342,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 154,
@@ -4371,7 +4371,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 155,
@@ -4418,7 +4418,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 157,
@@ -4464,7 +4464,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 159,
@@ -4560,7 +4560,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 162,
@@ -4594,7 +4594,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 163,
@@ -4686,7 +4686,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "Science"
+    "subject": "Math"
   },
   {
     "code": 166,
@@ -4749,7 +4749,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 168,
@@ -4840,7 +4840,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 171,
@@ -5062,7 +5062,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Science"
+    "subject": "Math"
   },
   {
     "code": 180,
@@ -5153,7 +5153,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 183,
@@ -5187,7 +5187,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 184,
@@ -5221,7 +5221,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 185,
@@ -5339,7 +5339,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 190,
@@ -5497,7 +5497,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Science"
+    "subject": "Math"
   },
   {
     "code": 195,
@@ -5555,7 +5555,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 197,
@@ -5602,7 +5602,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 199,
@@ -5620,7 +5620,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 200,
@@ -5649,7 +5649,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 201,
@@ -5678,7 +5678,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 202,
@@ -5818,7 +5818,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 207,
@@ -5886,7 +5886,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 209,
@@ -5930,7 +5930,7 @@
       }
     ],
     "dep_count": 4,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 210,
@@ -6023,7 +6023,7 @@
       }
     ],
     "dep_count": 9,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 212,
@@ -6127,7 +6127,7 @@
       }
     ],
     "dep_count": 4,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 216,
@@ -6197,7 +6197,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 219,
@@ -6215,7 +6215,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 220,
@@ -6238,7 +6238,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 221,
@@ -6383,7 +6383,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 225,
@@ -6417,7 +6417,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 226,
@@ -6471,7 +6471,7 @@
       }
     ],
     "dep_count": 7,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 227,
@@ -6600,7 +6600,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 231,
@@ -6634,7 +6634,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 232,
@@ -6668,7 +6668,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 233,
@@ -6742,7 +6742,7 @@
       }
     ],
     "dep_count": 8,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 234,
@@ -6771,7 +6771,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 235,
@@ -6795,7 +6795,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 236,
@@ -6910,7 +6910,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 240,
@@ -6934,7 +6934,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 241,
@@ -7036,7 +7036,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 244,
@@ -7060,7 +7060,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 245,
@@ -7084,7 +7084,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 246,
@@ -7141,7 +7141,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 248,
@@ -7180,7 +7180,7 @@
       }
     ],
     "dep_count": 4,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 249,
@@ -7209,7 +7209,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 250,
@@ -7245,7 +7245,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 252,
@@ -7331,7 +7331,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 255,
@@ -7375,7 +7375,7 @@
       }
     ],
     "dep_count": 4,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 256,
@@ -7393,7 +7393,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 257,
@@ -7416,7 +7416,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 258,
@@ -7455,7 +7455,7 @@
       }
     ],
     "dep_count": 4,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 259,
@@ -7479,7 +7479,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 260,
@@ -7513,7 +7513,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 261,
@@ -7629,7 +7629,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 265,
@@ -7687,7 +7687,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 267,
@@ -7716,7 +7716,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 268,
@@ -7832,7 +7832,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 271,
@@ -7856,7 +7856,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 272,
@@ -7921,7 +7921,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 275,
@@ -8018,7 +8018,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 278,
@@ -8047,7 +8047,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 279,
@@ -8110,7 +8110,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 281,
@@ -8178,7 +8178,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 283,
@@ -8256,7 +8256,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 285,
@@ -8319,7 +8319,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 287,
@@ -8337,7 +8337,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 288,
@@ -8376,7 +8376,7 @@
       }
     ],
     "dep_count": 4,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 289,
@@ -8410,7 +8410,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 290,
@@ -8456,7 +8456,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 292,
@@ -8480,7 +8480,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 293,
@@ -8521,7 +8521,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 295,
@@ -8603,7 +8603,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 298,
@@ -8627,7 +8627,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 299,
@@ -8645,7 +8645,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 300,
@@ -8702,7 +8702,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 302,
@@ -8779,7 +8779,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 305,
@@ -8803,7 +8803,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 306,
@@ -8850,7 +8850,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 308,
@@ -8903,7 +8903,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 310,
@@ -8927,7 +8927,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 311,
@@ -8974,7 +8974,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 313,
@@ -9083,7 +9083,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 317,
@@ -9186,7 +9186,7 @@
       }
     ],
     "dep_count": 4,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 319,
@@ -9204,7 +9204,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 320,
@@ -9248,7 +9248,7 @@
       }
     ],
     "dep_count": 4,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 321,
@@ -9301,7 +9301,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 323,
@@ -9413,7 +9413,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 328,
@@ -9447,7 +9447,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 329,
@@ -9470,7 +9470,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 330,
@@ -9499,7 +9499,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 331,
@@ -9605,7 +9605,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 335,
@@ -9653,7 +9653,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 337,
@@ -9682,7 +9682,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 338,
@@ -9781,7 +9781,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 342,
@@ -9838,7 +9838,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 344,
@@ -9877,7 +9877,7 @@
       }
     ],
     "dep_count": 4,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 345,
@@ -10012,7 +10012,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 349,
@@ -10065,7 +10065,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 351,
@@ -10089,7 +10089,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 352,
@@ -10284,7 +10284,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 359,
@@ -10323,7 +10323,7 @@
       }
     ],
     "dep_count": 4,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 360,
@@ -10347,7 +10347,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 361,
@@ -10371,7 +10371,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 362,
@@ -10389,7 +10389,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 363,
@@ -10455,7 +10455,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 366,
@@ -10508,7 +10508,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 368,
@@ -10526,7 +10526,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 369,
@@ -10657,7 +10657,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 375,
@@ -10686,7 +10686,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 376,
@@ -10710,7 +10710,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 377,
@@ -10758,7 +10758,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 379,
@@ -10852,7 +10852,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 383,
@@ -10891,7 +10891,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 384,
@@ -10909,7 +10909,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 385,
@@ -10933,7 +10933,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 386,
@@ -10981,7 +10981,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 388,
@@ -11005,7 +11005,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 389,
@@ -11039,7 +11039,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 390,
@@ -11063,7 +11063,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 391,
@@ -11081,7 +11081,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 392,
@@ -11110,7 +11110,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 393,
@@ -11197,7 +11197,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 396,
@@ -11221,7 +11221,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Science"
+    "subject": "Math"
   },
   {
     "code": 397,
@@ -11250,7 +11250,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 398,
@@ -11390,7 +11390,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 403,
@@ -11424,7 +11424,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Science"
+    "subject": "Math"
   },
   {
     "code": 404,
@@ -11573,7 +11573,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 409,
@@ -11622,7 +11622,7 @@
       }
     ],
     "dep_count": 6,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 410,
@@ -11721,7 +11721,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 414,
@@ -11750,7 +11750,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 415,
@@ -11966,7 +11966,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 422,
@@ -12012,7 +12012,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 424,
@@ -12046,7 +12046,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 425,
@@ -12075,7 +12075,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 426,
@@ -12099,7 +12099,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 427,
@@ -12147,7 +12147,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 429,
@@ -12205,7 +12205,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Science"
+    "subject": "Math"
   },
   {
     "code": 431,
@@ -12303,7 +12303,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 433,
@@ -12438,7 +12438,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Science"
+    "subject": "Math"
   },
   {
     "code": 437,
@@ -12472,7 +12472,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 438,
@@ -12490,7 +12490,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 439,
@@ -12508,7 +12508,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 440,
@@ -12549,7 +12549,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 442,
@@ -12578,7 +12578,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 443,
@@ -12601,7 +12601,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 444,
@@ -12873,7 +12873,7 @@
       }
     ],
     "dep_count": 5,
-    "subject": "Science"
+    "subject": "Math"
   },
   {
     "code": 451,
@@ -13008,7 +13008,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 455,
@@ -13032,7 +13032,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 456,
@@ -13071,7 +13071,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 457,
@@ -13089,7 +13089,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 458,
@@ -13415,7 +13415,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 470,
@@ -13555,7 +13555,7 @@
       }
     ],
     "dep_count": 6,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 474,
@@ -13604,7 +13604,7 @@
       }
     ],
     "dep_count": 6,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 475,
@@ -13651,7 +13651,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 477,
@@ -13808,7 +13808,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 483,
@@ -13837,7 +13837,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 484,
@@ -13885,7 +13885,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 486,
@@ -14021,7 +14021,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 490,
@@ -14039,7 +14039,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 491,
@@ -14250,7 +14250,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 500,
@@ -14278,7 +14278,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 501,
@@ -14387,7 +14387,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 505,
@@ -14513,7 +14513,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 510,
@@ -14670,7 +14670,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 516,
@@ -14699,7 +14699,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 517,
@@ -14728,7 +14728,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 518,
@@ -14777,7 +14777,7 @@
       }
     ],
     "dep_count": 6,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 519,
@@ -14821,7 +14821,7 @@
       }
     ],
     "dep_count": 5,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 520,
@@ -14926,7 +14926,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 524,
@@ -14990,7 +14990,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 527,
@@ -15008,7 +15008,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 528,
@@ -15026,7 +15026,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 529,
@@ -15161,7 +15161,7 @@
       }
     ],
     "dep_count": 6,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 533,
@@ -15195,7 +15195,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 534,
@@ -15213,7 +15213,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 535,
@@ -15237,7 +15237,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 536,
@@ -15342,7 +15342,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 540,
@@ -15386,7 +15386,7 @@
       }
     ],
     "dep_count": 5,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 541,
@@ -15538,7 +15538,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 544,
@@ -15567,7 +15567,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 545,
@@ -15636,7 +15636,7 @@
       }
     ],
     "dep_count": 10,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 546,
@@ -15709,7 +15709,7 @@
       }
     ],
     "dep_count": 5,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 548,
@@ -15857,7 +15857,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 553,
@@ -15985,7 +15985,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 558,
@@ -16021,7 +16021,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 560,
@@ -16045,7 +16045,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 561,
@@ -16251,7 +16251,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Science"
+    "subject": "Math"
   },
   {
     "code": 568,
@@ -16269,7 +16269,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 569,
@@ -16311,7 +16311,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 571,
@@ -16417,7 +16417,7 @@
       }
     ],
     "dep_count": 5,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 574,
@@ -16459,7 +16459,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 576,
@@ -16507,7 +16507,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 578,
@@ -16531,7 +16531,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 579,
@@ -16791,7 +16791,7 @@
       }
     ],
     "dep_count": 7,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 587,
@@ -16839,7 +16839,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 589,
@@ -16880,7 +16880,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 591,
@@ -16997,7 +16997,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 596,
@@ -17015,7 +17015,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 597,
@@ -17033,7 +17033,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 598,
@@ -17172,7 +17172,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 603,
@@ -17213,7 +17213,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 605,
@@ -17231,7 +17231,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 606,
@@ -17289,7 +17289,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 608,
@@ -17307,7 +17307,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 609,
@@ -17341,7 +17341,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 610,
@@ -17382,7 +17382,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 612,
@@ -17418,7 +17418,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 614,
@@ -17510,7 +17510,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 617,
@@ -17568,7 +17568,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 619,
@@ -17591,7 +17591,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 620,
@@ -17726,7 +17726,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 626,
@@ -17755,7 +17755,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 627,
@@ -18020,7 +18020,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 636,
@@ -18038,7 +18038,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 637,
@@ -18077,7 +18077,7 @@
       }
     ],
     "dep_count": 4,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 638,
@@ -18119,7 +18119,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 640,
@@ -18182,7 +18182,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 642,
@@ -18274,7 +18274,7 @@
       }
     ],
     "dep_count": 9,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 644,
@@ -18297,7 +18297,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 645,
@@ -18354,7 +18354,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 647,
@@ -18372,7 +18372,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 648,
@@ -18401,7 +18401,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 649,
@@ -18419,7 +18419,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 650,
@@ -18458,7 +18458,7 @@
       }
     ],
     "dep_count": 4,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 651,
@@ -18497,7 +18497,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 652,
@@ -18563,7 +18563,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 655,
@@ -18592,7 +18592,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Science"
+    "subject": "Math"
   },
   {
     "code": 656,
@@ -18628,7 +18628,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 658,
@@ -18646,7 +18646,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 659,
@@ -18680,7 +18680,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 660,
@@ -18709,7 +18709,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 661,
@@ -18727,7 +18727,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 662,
@@ -18799,7 +18799,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 665,
@@ -18875,7 +18875,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Science"
+    "subject": "Math"
   },
   {
     "code": 668,
@@ -18893,7 +18893,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Science"
+    "subject": "Math"
   },
   {
     "code": 669,
@@ -18965,7 +18965,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 673,
@@ -19047,7 +19047,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 676,
@@ -19070,7 +19070,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 677,
@@ -19093,7 +19093,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 678,
@@ -19111,7 +19111,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 679,
@@ -19187,7 +19187,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 682,
@@ -19205,7 +19205,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Science"
+    "subject": "Math"
   },
   {
     "code": 683,
@@ -19315,7 +19315,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 687,
@@ -19349,7 +19349,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 688,
@@ -19373,7 +19373,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 689,
@@ -19514,7 +19514,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 692,
@@ -19538,7 +19538,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 693,
@@ -19686,7 +19686,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 699,
@@ -19720,7 +19720,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 700,
@@ -19744,7 +19744,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 701,
@@ -19773,7 +19773,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 702,
@@ -19898,7 +19898,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 706,
@@ -19922,7 +19922,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 707,
@@ -20027,7 +20027,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 711,
@@ -20269,7 +20269,7 @@
       }
     ],
     "dep_count": 7,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 718,
@@ -20303,7 +20303,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 719,
@@ -20540,7 +20540,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 728,
@@ -20569,7 +20569,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 729,
@@ -20603,7 +20603,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 730,
@@ -20627,7 +20627,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 731,
@@ -20651,7 +20651,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 732,
@@ -20844,7 +20844,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Science"
+    "subject": "Math"
   },
   {
     "code": 738,
@@ -20896,7 +20896,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 740,
@@ -20925,7 +20925,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 741,
@@ -20954,7 +20954,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 742,
@@ -21222,7 +21222,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 752,
@@ -21251,7 +21251,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 753,
@@ -21275,7 +21275,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 754,
@@ -21351,7 +21351,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 757,
@@ -21375,7 +21375,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 758,
@@ -21404,7 +21404,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 759,
@@ -21462,7 +21462,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Science"
+    "subject": "Math"
   },
   {
     "code": 761,
@@ -21525,7 +21525,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 763,
@@ -21683,7 +21683,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 769,
@@ -21712,7 +21712,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 770,
@@ -21790,7 +21790,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 774,
@@ -21892,7 +21892,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 777,
@@ -21921,7 +21921,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 778,
@@ -21963,7 +21963,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 780,
@@ -21986,7 +21986,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 781,
@@ -22033,7 +22033,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 783,
@@ -22138,7 +22138,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 787,
@@ -22167,7 +22167,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 788,
@@ -22269,7 +22269,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 791,
@@ -22381,7 +22381,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 796,
@@ -22444,7 +22444,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 798,
@@ -22473,7 +22473,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 799,
@@ -22515,7 +22515,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 801,
@@ -22557,7 +22557,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 803,
@@ -22669,7 +22669,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 808,
@@ -22722,7 +22722,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 810,
@@ -22770,7 +22770,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 812,
@@ -22809,7 +22809,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 813,
@@ -22867,7 +22867,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 815,
@@ -22885,7 +22885,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 816,
@@ -22919,7 +22919,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 817,
@@ -22943,7 +22943,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 818,
@@ -23005,7 +23005,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 820,
@@ -23029,7 +23029,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 821,
@@ -23081,7 +23081,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 823,
@@ -23139,7 +23139,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 825,
@@ -23264,7 +23264,7 @@
       }
     ],
     "dep_count": 6,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 829,
@@ -23346,7 +23346,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 832,
@@ -23380,7 +23380,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 833,
@@ -23558,7 +23558,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 839,
@@ -23994,7 +23994,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 855,
@@ -24047,7 +24047,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 857,
@@ -24256,7 +24256,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 865,
@@ -24280,7 +24280,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 866,
@@ -24407,7 +24407,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 871,
@@ -24430,7 +24430,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Science"
+    "subject": "Math"
   },
   {
     "code": 872,
@@ -24459,7 +24459,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 873,
@@ -24507,7 +24507,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 875,
@@ -24663,7 +24663,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 881,
@@ -24934,7 +24934,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 891,
@@ -24976,7 +24976,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 893,
@@ -25068,7 +25068,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 896,
@@ -25097,7 +25097,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 897,
@@ -25234,7 +25234,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 903,
@@ -25263,7 +25263,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 904,
@@ -25370,7 +25370,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 907,
@@ -25452,7 +25452,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 910,
@@ -25529,7 +25529,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 913,
@@ -25653,7 +25653,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 918,
@@ -25765,7 +25765,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 923,
@@ -25870,7 +25870,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Science"
+    "subject": "Math"
   },
   {
     "code": 927,
@@ -25923,7 +25923,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 929,
@@ -25957,7 +25957,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 930,
@@ -26015,7 +26015,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 932,
@@ -26049,7 +26049,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 933,
@@ -26073,7 +26073,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 934,
@@ -26160,7 +26160,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 937,
@@ -26286,7 +26286,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 941,
@@ -26393,7 +26393,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 944,
@@ -26427,7 +26427,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 945,
@@ -26466,7 +26466,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 946,
@@ -26558,7 +26558,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 949,
@@ -26592,7 +26592,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 950,
@@ -26615,7 +26615,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 951,
@@ -26639,7 +26639,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Science"
+    "subject": "Math"
   },
   {
     "code": 952,
@@ -26663,7 +26663,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 953,
@@ -26710,7 +26710,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 955,
@@ -26786,7 +26786,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 958,
@@ -26820,7 +26820,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 959,
@@ -26849,7 +26849,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Science"
+    "subject": "Math"
   },
   {
     "code": 960,
@@ -26873,7 +26873,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 961,
@@ -26984,7 +26984,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 965,
@@ -27013,7 +27013,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 966,
@@ -27100,7 +27100,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 969,
@@ -27134,7 +27134,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 970,
@@ -27158,7 +27158,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 971,
@@ -27182,7 +27182,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 972,
@@ -27200,7 +27200,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 973,
@@ -27253,7 +27253,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 975,
@@ -27287,7 +27287,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 976,
@@ -27329,7 +27329,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 978,
@@ -27387,7 +27387,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 980,
@@ -27416,7 +27416,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 981,
@@ -27445,7 +27445,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 982,
@@ -27604,7 +27604,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 988,
@@ -27628,7 +27628,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 989,
@@ -27751,7 +27751,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 994,
@@ -27785,7 +27785,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 995,
@@ -27819,7 +27819,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 996,
@@ -27878,7 +27878,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 999,
@@ -27902,7 +27902,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1000,
@@ -27936,7 +27936,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1001,
@@ -28028,7 +28028,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1004,
@@ -28090,7 +28090,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1006,
@@ -28129,7 +28129,7 @@
       }
     ],
     "dep_count": 4,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1007,
@@ -28206,7 +28206,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1010,
@@ -28282,7 +28282,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1013,
@@ -28358,7 +28358,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1016,
@@ -28387,7 +28387,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1017,
@@ -28497,7 +28497,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1021,
@@ -28579,7 +28579,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1024,
@@ -28734,7 +28734,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1029,
@@ -28752,7 +28752,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1030,
@@ -28853,7 +28853,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1034,
@@ -28976,7 +28976,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1039,
@@ -29023,7 +29023,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1041,
@@ -29052,7 +29052,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1042,
@@ -29151,7 +29151,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1046,
@@ -29175,7 +29175,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1047,
@@ -29193,7 +29193,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1048,
@@ -29264,7 +29264,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1051,
@@ -29343,7 +29343,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1054,
@@ -29391,7 +29391,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1056,
@@ -29487,7 +29487,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1060,
@@ -29545,7 +29545,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1062,
@@ -29579,7 +29579,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1063,
@@ -29644,7 +29644,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1066,
@@ -29722,7 +29722,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1068,
@@ -29746,7 +29746,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1069,
@@ -29770,7 +29770,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1070,
@@ -29794,7 +29794,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1071,
@@ -29847,7 +29847,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1073,
@@ -29871,7 +29871,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1074,
@@ -29900,7 +29900,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1075,
@@ -29966,7 +29966,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1077,
@@ -29995,7 +29995,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1078,
@@ -30232,7 +30232,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1088,
@@ -30348,7 +30348,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1092,
@@ -30372,7 +30372,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1093,
@@ -30396,7 +30396,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1094,
@@ -30483,7 +30483,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1097,
@@ -30570,7 +30570,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1100,
@@ -30685,7 +30685,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1104,
@@ -30714,7 +30714,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1105,
@@ -30843,7 +30843,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1110,
@@ -31008,7 +31008,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1117,
@@ -31037,7 +31037,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1118,
@@ -31061,7 +31061,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1119,
@@ -31114,7 +31114,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1121,
@@ -31156,7 +31156,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1123,
@@ -31185,7 +31185,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1124,
@@ -31266,7 +31266,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1127,
@@ -31290,7 +31290,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1128,
@@ -31343,7 +31343,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1130,
@@ -31377,7 +31377,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1131,
@@ -31401,7 +31401,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1132,
@@ -31443,7 +31443,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1134,
@@ -31490,7 +31490,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1136,
@@ -31514,7 +31514,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1137,
@@ -31538,7 +31538,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1138,
@@ -31556,7 +31556,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1139,
@@ -31595,7 +31595,7 @@
       }
     ],
     "dep_count": 4,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1140,
@@ -31658,7 +31658,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1142,
@@ -31676,7 +31676,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1143,
@@ -31781,7 +31781,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1147,
@@ -31873,7 +31873,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1150,
@@ -31936,7 +31936,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1152,
@@ -31994,7 +31994,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1154,
@@ -32191,7 +32191,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Science"
+    "subject": "Math"
   },
   {
     "code": 1161,
@@ -32264,7 +32264,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "Science"
+    "subject": "Math"
   },
   {
     "code": 1163,
@@ -32288,7 +32288,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1164,
@@ -32369,7 +32369,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1167,
@@ -32393,7 +32393,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1168,
@@ -32427,7 +32427,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Science"
+    "subject": "Math"
   },
   {
     "code": 1169,
@@ -32451,7 +32451,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1170,
@@ -32493,7 +32493,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Science"
+    "subject": "Math"
   },
   {
     "code": 1172,
@@ -32599,7 +32599,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1176,
@@ -32664,7 +32664,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1179,
@@ -32682,7 +32682,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1180,
@@ -32700,7 +32700,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1181,
@@ -32724,7 +32724,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1182,
@@ -32858,7 +32858,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1187,
@@ -32876,7 +32876,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1188,
@@ -32981,7 +32981,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1192,
@@ -33030,7 +33030,7 @@
       }
     ],
     "dep_count": 4,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1193,
@@ -33077,7 +33077,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1195,
@@ -33106,7 +33106,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1196,
@@ -33196,7 +33196,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1200,
@@ -33258,7 +33258,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1202,
@@ -33502,7 +33502,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Science"
+    "subject": "Math"
   },
   {
     "code": 1211,
@@ -33531,7 +33531,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1212,
@@ -33560,7 +33560,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1213,
@@ -33578,7 +33578,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1214,
@@ -33696,7 +33696,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Arts"
+    "subject": "Math"
   },
   {
     "code": 1219,
@@ -33868,7 +33868,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Science"
+    "subject": "Math"
   },
   {
     "code": 1226,
@@ -33892,7 +33892,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Science"
+    "subject": "Math"
   },
   {
     "code": 1227,
@@ -33916,7 +33916,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1228,
@@ -33963,7 +33963,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1230,
@@ -34082,7 +34082,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1235,
@@ -34278,7 +34278,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1243,
@@ -34302,7 +34302,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1244,
@@ -34346,7 +34346,7 @@
       }
     ],
     "dep_count": 4,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1245,
@@ -34399,7 +34399,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1247,
@@ -34423,7 +34423,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1248,
@@ -34471,7 +34471,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1250,
@@ -34494,7 +34494,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1251,
@@ -34564,7 +34564,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1254,
@@ -34588,7 +34588,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1255,
@@ -34671,7 +34671,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1259,
@@ -34689,7 +34689,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1260,
@@ -34772,7 +34772,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1264,
@@ -34819,7 +34819,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1266,
@@ -34906,7 +34906,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1269,
@@ -34964,7 +34964,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1271,
@@ -34993,7 +34993,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1272,
@@ -35040,7 +35040,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1274,
@@ -35081,7 +35081,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1276,
@@ -35093,7 +35093,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1277,
@@ -35141,7 +35141,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1279,
@@ -35182,7 +35182,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1281,
@@ -35234,7 +35234,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1283,
@@ -35399,7 +35399,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1290,
@@ -35475,7 +35475,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1293,
@@ -35498,7 +35498,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1294,
@@ -35674,7 +35674,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1302,
@@ -35780,7 +35780,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1307,
@@ -35828,7 +35828,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1309,
@@ -35861,7 +35861,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1310,
@@ -35884,7 +35884,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1311,
@@ -35977,7 +35977,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1315,
@@ -36049,7 +36049,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1319,
@@ -36119,7 +36119,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1322,
@@ -36200,7 +36200,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1325,
@@ -36234,7 +36234,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1326,
@@ -36323,7 +36323,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1330,
@@ -36393,7 +36393,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1333,
@@ -36411,7 +36411,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1334,
@@ -36434,7 +36434,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1335,
@@ -36482,7 +36482,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1337,
@@ -36558,7 +36558,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1340,
@@ -36587,7 +36587,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1341,
@@ -36635,7 +36635,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1343,
@@ -36734,7 +36734,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Science"
+    "subject": "Math"
   },
   {
     "code": 1347,
@@ -36861,7 +36861,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1352,
@@ -36926,7 +36926,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1355,
@@ -36960,7 +36960,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1356,
@@ -37011,7 +37011,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1358,
@@ -37035,7 +37035,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1359,
@@ -37215,7 +37215,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Science"
+    "subject": "Math"
   },
   {
     "code": 1366,
@@ -37288,7 +37288,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1368,
@@ -37381,7 +37381,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1372,
@@ -37427,7 +37427,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1374,
@@ -37492,7 +37492,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1377,
@@ -37528,7 +37528,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1379,
@@ -37665,7 +37665,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1385,
@@ -37688,7 +37688,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1386,
@@ -37771,7 +37771,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1390,
@@ -37794,7 +37794,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1391,
@@ -37812,7 +37812,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1392,
@@ -37854,7 +37854,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1394,
@@ -37872,7 +37872,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1395,
@@ -38032,7 +38032,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1402,
@@ -38056,7 +38056,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1403,
@@ -38164,7 +38164,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1408,
@@ -38235,7 +38235,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1411,
@@ -38253,7 +38253,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1412,
@@ -38289,7 +38289,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1414,
@@ -38313,7 +38313,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1415,
@@ -38336,7 +38336,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Science"
+    "subject": "Math"
   },
   {
     "code": 1416,
@@ -38407,7 +38407,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1419,
@@ -38599,7 +38599,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1427,
@@ -38623,7 +38623,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1428,
@@ -38683,7 +38683,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1431,
@@ -38716,7 +38716,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1432,
@@ -38904,7 +38904,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1440,
@@ -38975,7 +38975,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1443,
@@ -38993,7 +38993,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1444,
@@ -39044,7 +39044,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1446,
@@ -39097,7 +39097,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1448,
@@ -39300,7 +39300,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1456,
@@ -39434,7 +39434,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1461,
@@ -39533,7 +39533,7 @@
     ],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1465,
@@ -39643,7 +39643,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1469,
@@ -39719,7 +39719,7 @@
       }
     ],
     "dep_count": 3,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1472,
@@ -39847,7 +39847,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1477,
@@ -40002,7 +40002,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1484,
@@ -40026,7 +40026,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1485,
@@ -40074,7 +40074,7 @@
       }
     ],
     "dep_count": 1,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1487,
@@ -40132,7 +40132,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Computing"
+    "subject": "Math"
   },
   {
     "code": 1490,
@@ -40156,7 +40156,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Translated (other)"
+    "subject": "Science"
   },
   {
     "code": 1492,
@@ -40180,7 +40180,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Skill Check"
+    "subject": "History / Social Studies"
   },
   {
     "code": 1494,
@@ -40192,7 +40192,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Content Check"
+    "subject": "History / Social Studies"
   },
   {
     "code": 1495,
@@ -40204,7 +40204,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1496,
@@ -40216,7 +40216,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Translated (other)"
+    "subject": "Other / Unclear"
   },
   {
     "code": 1497,
@@ -40246,7 +40246,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1499,
@@ -40269,7 +40269,7 @@
       }
     ],
     "dep_count": 2,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1500,
@@ -40281,7 +40281,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "English / Language Arts"
+    "subject": "Math"
   },
   {
     "code": 1501,
@@ -40413,7 +40413,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Diagnostic"
+    "subject": "Test Prep (SAT)"
   },
   {
     "code": 1512,
@@ -40425,7 +40425,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Diagnostic"
+    "subject": "Test Prep (SAT)"
   },
   {
     "code": 1513,
@@ -40437,7 +40437,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Diagnostic"
+    "subject": "Test Prep (SAT)"
   },
   {
     "code": 1514,
@@ -40449,7 +40449,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Diagnostic"
+    "subject": "Test Prep (SAT)"
   },
   {
     "code": 1515,
@@ -40461,7 +40461,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Skill Check"
+    "subject": "Math"
   },
   {
     "code": 1516,
@@ -40485,7 +40485,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Skill Check"
+    "subject": "Science"
   },
   {
     "code": 1518,
@@ -40497,7 +40497,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Skill Check"
+    "subject": "History / Social Studies"
   },
   {
     "code": 1519,
@@ -40509,7 +40509,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Skill Check"
+    "subject": "Math"
   },
   {
     "code": 1520,
@@ -40521,7 +40521,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Skill Check"
+    "subject": "Math"
   },
   {
     "code": 1521,
@@ -40533,7 +40533,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Skill Check"
+    "subject": "Science"
   },
   {
     "code": 1522,
@@ -40545,7 +40545,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Skill Check"
+    "subject": "Math"
   },
   {
     "code": 1523,
@@ -40557,7 +40557,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Skill Check"
+    "subject": "Math"
   },
   {
     "code": 1524,
@@ -40569,7 +40569,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Skill Check"
+    "subject": "Science"
   },
   {
     "code": 1525,
@@ -40581,7 +40581,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Skill Check"
+    "subject": "Science"
   },
   {
     "code": 1526,
@@ -40593,7 +40593,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1527,
@@ -40605,7 +40605,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1528,
@@ -40617,7 +40617,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1529,
@@ -40629,7 +40629,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1530,
@@ -40641,7 +40641,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1531,
@@ -40653,7 +40653,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1532,
@@ -40665,7 +40665,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1533,
@@ -40677,7 +40677,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1534,
@@ -40689,7 +40689,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1535,
@@ -40701,7 +40701,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1536,
@@ -40713,7 +40713,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1537,
@@ -40725,7 +40725,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1538,
@@ -40737,7 +40737,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1539,
@@ -40749,7 +40749,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1540,
@@ -40761,7 +40761,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1541,
@@ -40773,7 +40773,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1542,
@@ -40785,7 +40785,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1543,
@@ -40797,7 +40797,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1544,
@@ -40809,7 +40809,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1545,
@@ -40821,7 +40821,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1546,
@@ -40833,7 +40833,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1547,
@@ -40845,7 +40845,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1548,
@@ -40857,7 +40857,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1549,
@@ -40869,7 +40869,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1550,
@@ -40881,7 +40881,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1551,
@@ -40893,7 +40893,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1552,
@@ -40905,7 +40905,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1553,
@@ -40917,7 +40917,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1554,
@@ -40929,7 +40929,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1555,
@@ -40941,7 +40941,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1556,
@@ -40953,7 +40953,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1557,
@@ -40965,7 +40965,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1558,
@@ -40977,7 +40977,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1559,
@@ -40989,7 +40989,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1560,
@@ -41001,7 +41001,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1561,
@@ -41013,7 +41013,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1562,
@@ -41025,7 +41025,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1563,
@@ -41037,7 +41037,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1564,
@@ -41049,7 +41049,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1565,
@@ -41061,7 +41061,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Computing"
   },
   {
     "code": 1566,
@@ -41073,7 +41073,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1567,
@@ -41085,7 +41085,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1568,
@@ -41097,7 +41097,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1569,
@@ -41109,7 +41109,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1570,
@@ -41121,7 +41121,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "History / Social Studies"
   },
   {
     "code": 1571,
@@ -41133,7 +41133,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1572,
@@ -41145,7 +41145,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1573,
@@ -41157,7 +41157,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1574,
@@ -41169,7 +41169,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1575,
@@ -41181,7 +41181,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1576,
@@ -41193,7 +41193,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1577,
@@ -41205,7 +41205,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1578,
@@ -41217,7 +41217,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1579,
@@ -41229,7 +41229,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1580,
@@ -41241,7 +41241,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Humanities)"
+    "subject": "Arts & Humanities"
   },
   {
     "code": 1581,
@@ -41253,7 +41253,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Science"
   },
   {
     "code": 1582,
@@ -41265,7 +41265,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Science"
   },
   {
     "code": 1583,
@@ -41277,7 +41277,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Arts & Humanities"
   },
   {
     "code": 1584,
@@ -41289,7 +41289,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Humanities)"
+    "subject": "Arts & Humanities"
   },
   {
     "code": 1585,
@@ -41301,7 +41301,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1586,
@@ -41313,7 +41313,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1587,
@@ -41325,7 +41325,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1588,
@@ -41337,7 +41337,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1589,
@@ -41349,7 +41349,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1590,
@@ -41361,7 +41361,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1591,
@@ -41373,7 +41373,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1592,
@@ -41385,7 +41385,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1593,
@@ -41397,7 +41397,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1594,
@@ -41409,7 +41409,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1595,
@@ -41421,7 +41421,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1596,
@@ -41433,7 +41433,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1597,
@@ -41445,7 +41445,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1598,
@@ -41457,7 +41457,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1599,
@@ -41469,7 +41469,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1600,
@@ -41481,7 +41481,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1601,
@@ -41493,7 +41493,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1602,
@@ -41505,7 +41505,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1603,
@@ -41517,7 +41517,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1604,
@@ -41529,7 +41529,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1605,
@@ -41541,7 +41541,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1606,
@@ -41553,7 +41553,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1607,
@@ -41565,7 +41565,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1608,
@@ -41577,7 +41577,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1609,
@@ -41589,7 +41589,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1610,
@@ -41601,7 +41601,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1611,
@@ -41613,7 +41613,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1612,
@@ -41625,7 +41625,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1613,
@@ -41637,7 +41637,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1614,
@@ -41649,7 +41649,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1615,
@@ -41661,7 +41661,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1616,
@@ -41673,7 +41673,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1617,
@@ -41685,7 +41685,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1618,
@@ -41697,7 +41697,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1619,
@@ -41709,7 +41709,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1620,
@@ -41721,7 +41721,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1621,
@@ -41733,7 +41733,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1622,
@@ -41745,7 +41745,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1623,
@@ -41757,7 +41757,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1624,
@@ -41769,7 +41769,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1625,
@@ -41781,7 +41781,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1626,
@@ -41793,7 +41793,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1627,
@@ -41805,7 +41805,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1628,
@@ -41817,7 +41817,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1629,
@@ -41829,7 +41829,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1630,
@@ -41841,7 +41841,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1631,
@@ -41853,7 +41853,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1632,
@@ -41865,7 +41865,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1633,
@@ -41877,7 +41877,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1634,
@@ -41889,7 +41889,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1635,
@@ -41901,7 +41901,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1636,
@@ -41913,7 +41913,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1637,
@@ -41925,7 +41925,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1638,
@@ -41937,7 +41937,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1639,
@@ -41949,7 +41949,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1640,
@@ -41961,7 +41961,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1641,
@@ -41973,7 +41973,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1642,
@@ -41985,7 +41985,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1643,
@@ -41997,7 +41997,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1644,
@@ -42009,7 +42009,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Humanities)"
+    "subject": "History / Social Studies"
   },
   {
     "code": 1645,
@@ -42021,7 +42021,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1646,
@@ -42033,7 +42033,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1647,
@@ -42045,7 +42045,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1648,
@@ -42057,7 +42057,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1649,
@@ -42069,7 +42069,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1650,
@@ -42081,7 +42081,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1651,
@@ -42093,7 +42093,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Computing"
   },
   {
     "code": 1652,
@@ -42105,7 +42105,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1653,
@@ -42117,7 +42117,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1654,
@@ -42129,7 +42129,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1655,
@@ -42141,7 +42141,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1656,
@@ -42153,7 +42153,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1657,
@@ -42165,7 +42165,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1658,
@@ -42177,7 +42177,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1659,
@@ -42189,7 +42189,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1660,
@@ -42201,7 +42201,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1661,
@@ -42213,7 +42213,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1662,
@@ -42225,7 +42225,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1663,
@@ -42237,7 +42237,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1664,
@@ -42249,7 +42249,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1665,
@@ -42261,7 +42261,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1666,
@@ -42273,7 +42273,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1667,
@@ -42285,7 +42285,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1668,
@@ -42297,7 +42297,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1669,
@@ -42309,7 +42309,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1670,
@@ -42321,7 +42321,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1671,
@@ -42333,7 +42333,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1672,
@@ -42345,7 +42345,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1673,
@@ -42357,7 +42357,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1674,
@@ -42369,7 +42369,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1675,
@@ -42381,7 +42381,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1676,
@@ -42393,7 +42393,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1677,
@@ -42405,7 +42405,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Arts & Humanities"
   },
   {
     "code": 1678,
@@ -42417,7 +42417,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1679,
@@ -42429,7 +42429,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1680,
@@ -42441,7 +42441,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1681,
@@ -42453,7 +42453,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1682,
@@ -42465,7 +42465,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1683,
@@ -42477,7 +42477,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1684,
@@ -42489,7 +42489,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1685,
@@ -42501,7 +42501,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1686,
@@ -42513,7 +42513,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1687,
@@ -42525,7 +42525,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1688,
@@ -42537,7 +42537,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1689,
@@ -42549,7 +42549,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1690,
@@ -42561,7 +42561,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1691,
@@ -42573,7 +42573,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1692,
@@ -42585,7 +42585,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1693,
@@ -42597,7 +42597,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1694,
@@ -42609,7 +42609,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1695,
@@ -42621,7 +42621,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1696,
@@ -42633,7 +42633,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1697,
@@ -42645,7 +42645,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1698,
@@ -42657,7 +42657,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1699,
@@ -42669,7 +42669,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1700,
@@ -42681,7 +42681,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1701,
@@ -42693,7 +42693,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1702,
@@ -42705,7 +42705,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1703,
@@ -42717,7 +42717,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Humanities)"
+    "subject": "Arts & Humanities"
   },
   {
     "code": 1704,
@@ -42729,7 +42729,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1705,
@@ -42741,7 +42741,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "History / Social Studies"
   },
   {
     "code": 1706,
@@ -42753,7 +42753,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1707,
@@ -42765,7 +42765,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1708,
@@ -42777,7 +42777,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1709,
@@ -42789,7 +42789,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1710,
@@ -42801,7 +42801,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1711,
@@ -42813,7 +42813,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1712,
@@ -42825,7 +42825,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1713,
@@ -42837,7 +42837,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1714,
@@ -42849,7 +42849,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1715,
@@ -42861,7 +42861,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1716,
@@ -42873,7 +42873,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1717,
@@ -42885,7 +42885,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1718,
@@ -42897,7 +42897,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1719,
@@ -42909,7 +42909,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1720,
@@ -42921,7 +42921,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1721,
@@ -42933,7 +42933,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1722,
@@ -42945,7 +42945,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1723,
@@ -42957,7 +42957,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Science)"
+    "subject": "Math"
   },
   {
     "code": 1724,
@@ -42969,7 +42969,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1725,
@@ -42981,7 +42981,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1726,
@@ -42993,7 +42993,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1727,
@@ -43005,7 +43005,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1728,
@@ -43017,7 +43017,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1729,
@@ -43029,7 +43029,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1730,
@@ -43041,7 +43041,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1731,
@@ -43053,7 +43053,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1732,
@@ -43065,7 +43065,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1733,
@@ -43077,7 +43077,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1734,
@@ -43089,7 +43089,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1735,
@@ -43101,7 +43101,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1736,
@@ -43113,7 +43113,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1737,
@@ -43125,7 +43125,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1738,
@@ -43137,7 +43137,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1739,
@@ -43149,7 +43149,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1740,
@@ -43161,7 +43161,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1741,
@@ -43173,7 +43173,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1742,
@@ -43185,7 +43185,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1743,
@@ -43197,7 +43197,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1744,
@@ -43209,7 +43209,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1745,
@@ -43221,7 +43221,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1746,
@@ -43233,7 +43233,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1747,
@@ -43245,7 +43245,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1748,
@@ -43257,7 +43257,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1749,
@@ -43269,7 +43269,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1750,
@@ -43281,7 +43281,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1751,
@@ -43293,7 +43293,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1752,
@@ -43305,7 +43305,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1753,
@@ -43317,7 +43317,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1754,
@@ -43329,7 +43329,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1755,
@@ -43341,7 +43341,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1756,
@@ -43353,7 +43353,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1757,
@@ -43365,7 +43365,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1758,
@@ -43377,7 +43377,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1759,
@@ -43389,7 +43389,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1760,
@@ -43401,7 +43401,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1761,
@@ -43413,7 +43413,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1762,
@@ -43425,7 +43425,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1763,
@@ -43437,7 +43437,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1764,
@@ -43449,7 +43449,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1765,
@@ -43461,7 +43461,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1766,
@@ -43473,7 +43473,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1767,
@@ -43485,7 +43485,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Humanities)"
+    "subject": "Arts & Humanities"
   },
   {
     "code": 1768,
@@ -43497,7 +43497,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Arts & Humanities"
   },
   {
     "code": 1769,
@@ -43509,7 +43509,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "History / Social Studies"
   },
   {
     "code": 1770,
@@ -43521,7 +43521,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1771,
@@ -43533,7 +43533,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1772,
@@ -43545,7 +43545,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1773,
@@ -43557,7 +43557,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Computing"
   },
   {
     "code": 1774,
@@ -43569,7 +43569,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Computing"
   },
   {
     "code": 1775,
@@ -43581,7 +43581,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Science)"
+    "subject": "Science"
   },
   {
     "code": 1776,
@@ -43593,7 +43593,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1777,
@@ -43605,7 +43605,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1778,
@@ -43617,7 +43617,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1779,
@@ -43629,7 +43629,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1780,
@@ -43641,7 +43641,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1781,
@@ -43653,7 +43653,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1782,
@@ -43665,7 +43665,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1783,
@@ -43677,7 +43677,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1784,
@@ -43689,7 +43689,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1785,
@@ -43701,7 +43701,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1786,
@@ -43713,7 +43713,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1787,
@@ -43725,7 +43725,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1788,
@@ -43737,7 +43737,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1789,
@@ -43749,7 +43749,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1790,
@@ -43761,7 +43761,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1791,
@@ -43773,7 +43773,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1792,
@@ -43785,7 +43785,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1793,
@@ -43797,7 +43797,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1794,
@@ -43809,7 +43809,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1795,
@@ -43821,7 +43821,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1796,
@@ -43833,7 +43833,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1797,
@@ -43845,7 +43845,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1798,
@@ -43857,7 +43857,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1799,
@@ -43869,7 +43869,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1800,
@@ -43881,7 +43881,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1801,
@@ -43893,7 +43893,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1802,
@@ -43905,7 +43905,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1803,
@@ -43917,7 +43917,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1804,
@@ -43929,7 +43929,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1805,
@@ -43941,7 +43941,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1806,
@@ -43953,7 +43953,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1807,
@@ -43965,7 +43965,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1808,
@@ -43977,7 +43977,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1809,
@@ -43989,7 +43989,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1810,
@@ -44001,7 +44001,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1811,
@@ -44013,7 +44013,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1812,
@@ -44025,7 +44025,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1813,
@@ -44037,7 +44037,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1814,
@@ -44049,7 +44049,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1815,
@@ -44061,7 +44061,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Humanities)"
+    "subject": "Arts & Humanities"
   },
   {
     "code": 1816,
@@ -44073,7 +44073,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "History / Social Studies"
   },
   {
     "code": 1817,
@@ -44085,7 +44085,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1818,
@@ -44097,7 +44097,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1819,
@@ -44109,7 +44109,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1820,
@@ -44121,7 +44121,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1821,
@@ -44133,7 +44133,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1822,
@@ -44145,7 +44145,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1823,
@@ -44157,7 +44157,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1824,
@@ -44169,7 +44169,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1825,
@@ -44181,7 +44181,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1826,
@@ -44193,7 +44193,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1827,
@@ -44205,7 +44205,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1828,
@@ -44217,7 +44217,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1829,
@@ -44229,7 +44229,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1830,
@@ -44241,7 +44241,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1831,
@@ -44253,7 +44253,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1832,
@@ -44265,7 +44265,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1833,
@@ -44277,7 +44277,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1834,
@@ -44289,7 +44289,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1835,
@@ -44301,7 +44301,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1836,
@@ -44313,7 +44313,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1837,
@@ -44325,7 +44325,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1838,
@@ -44337,7 +44337,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1839,
@@ -44349,7 +44349,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1840,
@@ -44361,7 +44361,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1841,
@@ -44373,7 +44373,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1842,
@@ -44385,7 +44385,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1843,
@@ -44397,7 +44397,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1844,
@@ -44409,7 +44409,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1845,
@@ -44421,7 +44421,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1846,
@@ -44433,7 +44433,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1847,
@@ -44445,7 +44445,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1848,
@@ -44457,7 +44457,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1849,
@@ -44469,7 +44469,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1850,
@@ -44481,7 +44481,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1851,
@@ -44493,7 +44493,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1852,
@@ -44505,7 +44505,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1853,
@@ -44517,7 +44517,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1854,
@@ -44529,7 +44529,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Science"
   },
   {
     "code": 1855,
@@ -44541,7 +44541,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1856,
@@ -44553,7 +44553,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1857,
@@ -44565,7 +44565,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1858,
@@ -44577,7 +44577,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Arts & Humanities"
   },
   {
     "code": 1859,
@@ -44589,7 +44589,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Arts & Humanities"
   },
   {
     "code": 1860,
@@ -44601,7 +44601,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1861,
@@ -44613,7 +44613,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1862,
@@ -44625,7 +44625,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1863,
@@ -44637,7 +44637,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1864,
@@ -44649,7 +44649,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1865,
@@ -44661,7 +44661,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Science"
   },
   {
     "code": 1866,
@@ -44673,7 +44673,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1867,
@@ -44685,7 +44685,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1868,
@@ -44697,7 +44697,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Humanities)"
+    "subject": "English / Language Arts"
   },
   {
     "code": 1869,
@@ -44709,7 +44709,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Humanities)"
+    "subject": "English / Language Arts"
   },
   {
     "code": 1870,
@@ -44721,7 +44721,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Humanities)"
+    "subject": "English / Language Arts"
   },
   {
     "code": 1871,
@@ -44733,7 +44733,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Humanities)"
+    "subject": "English / Language Arts"
   },
   {
     "code": 1872,
@@ -44745,7 +44745,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Humanities)"
+    "subject": "English / Language Arts"
   },
   {
     "code": 1873,
@@ -44757,7 +44757,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Humanities)"
+    "subject": "Math"
   },
   {
     "code": 1874,
@@ -44769,7 +44769,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "History / Social Studies"
   },
   {
     "code": 1875,
@@ -44781,7 +44781,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "History / Social Studies"
   },
   {
     "code": 1876,
@@ -44793,7 +44793,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "History / Social Studies"
   },
   {
     "code": 1877,
@@ -44805,7 +44805,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "History / Social Studies"
   },
   {
     "code": 1878,
@@ -44817,7 +44817,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "History / Social Studies"
   },
   {
     "code": 1879,
@@ -44829,7 +44829,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1880,
@@ -44841,7 +44841,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1881,
@@ -44853,7 +44853,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Humanities)"
+    "subject": "History / Social Studies"
   },
   {
     "code": 1882,
@@ -44865,7 +44865,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1883,
@@ -44877,7 +44877,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1884,
@@ -44889,7 +44889,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1885,
@@ -44901,7 +44901,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1886,
@@ -44913,7 +44913,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1887,
@@ -44925,7 +44925,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1888,
@@ -44937,7 +44937,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1889,
@@ -44949,7 +44949,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Humanities)"
+    "subject": "Math"
   },
   {
     "code": 1890,
@@ -44961,7 +44961,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1891,
@@ -44973,7 +44973,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1892,
@@ -44985,7 +44985,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1893,
@@ -44997,7 +44997,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1894,
@@ -45009,7 +45009,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "History / Social Studies"
   },
   {
     "code": 1895,
@@ -45021,7 +45021,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1896,
@@ -45033,7 +45033,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1897,
@@ -45045,7 +45045,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1898,
@@ -45057,7 +45057,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1899,
@@ -45069,7 +45069,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1900,
@@ -45081,7 +45081,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Computing"
   },
   {
     "code": 1901,
@@ -45093,7 +45093,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Humanities)"
+    "subject": "English / Language Arts"
   },
   {
     "code": 1902,
@@ -45105,7 +45105,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Humanities)"
+    "subject": "English / Language Arts"
   },
   {
     "code": 1903,
@@ -45117,7 +45117,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1904,
@@ -45129,7 +45129,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1905,
@@ -45141,7 +45141,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1906,
@@ -45153,7 +45153,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1907,
@@ -45165,7 +45165,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1908,
@@ -45177,7 +45177,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1909,
@@ -45189,7 +45189,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1910,
@@ -45201,7 +45201,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1911,
@@ -45213,7 +45213,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1912,
@@ -45225,7 +45225,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1913,
@@ -45237,7 +45237,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1914,
@@ -45249,7 +45249,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "History / Social Studies"
   },
   {
     "code": 1915,
@@ -45261,7 +45261,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Humanities)"
+    "subject": "History / Social Studies"
   },
   {
     "code": 1916,
@@ -45273,7 +45273,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Arts & Humanities"
   },
   {
     "code": 1917,
@@ -45285,7 +45285,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Arts & Humanities"
   },
   {
     "code": 1918,
@@ -45297,7 +45297,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1919,
@@ -45309,7 +45309,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1920,
@@ -45321,7 +45321,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1921,
@@ -45333,7 +45333,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1922,
@@ -45345,7 +45345,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1923,
@@ -45357,7 +45357,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1924,
@@ -45369,7 +45369,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1925,
@@ -45381,7 +45381,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1926,
@@ -45393,7 +45393,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1927,
@@ -45405,7 +45405,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Science)"
+    "subject": "Math"
   },
   {
     "code": 1928,
@@ -45417,7 +45417,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Science)"
+    "subject": "Science"
   },
   {
     "code": 1929,
@@ -45429,7 +45429,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Humanities)"
+    "subject": "English / Language Arts"
   },
   {
     "code": 1930,
@@ -45441,7 +45441,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Humanities)"
+    "subject": "English / Language Arts"
   },
   {
     "code": 1931,
@@ -45453,7 +45453,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1932,
@@ -45465,7 +45465,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1933,
@@ -45477,7 +45477,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "History / Social Studies"
   },
   {
     "code": 1934,
@@ -45489,7 +45489,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1935,
@@ -45501,7 +45501,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1936,
@@ -45513,7 +45513,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1937,
@@ -45525,7 +45525,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1938,
@@ -45537,7 +45537,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1939,
@@ -45549,7 +45549,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1940,
@@ -45561,7 +45561,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1941,
@@ -45573,7 +45573,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1942,
@@ -45585,7 +45585,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1943,
@@ -45597,7 +45597,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1944,
@@ -45609,7 +45609,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Humanities)"
+    "subject": "Arts & Humanities"
   },
   {
     "code": 1945,
@@ -45621,7 +45621,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Other)"
+    "subject": "Math"
   },
   {
     "code": 1946,
@@ -45633,7 +45633,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1947,
@@ -45645,7 +45645,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1948,
@@ -45657,7 +45657,7 @@
     "prereqs_resolved": [],
     "depended_by": [],
     "dep_count": 0,
-    "subject": "Quiz (Math)"
+    "subject": "Math"
   },
   {
     "code": 1949,

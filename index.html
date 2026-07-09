@@ -266,13 +266,6 @@ em.highlight {
   overflow: hidden;
   flex-shrink: 0;
 }
-.graph-panel svg {
-  display: block;
-  width: 100%;
-  height: 380px;
-  cursor: grab;
-}
-.graph-panel svg:active { cursor: grabbing; }
 .graph-panel .graph-hint {
   position: absolute;
   bottom: 4px;
@@ -280,27 +273,8 @@ em.highlight {
   font-size: 10px;
   color: var(--text-muted);
   pointer-events: none;
+  z-index: 1;
 }
-.graph-node .node-rect {
-  transition: width 0.08s, height 0.08s, x 0.08s, y 0.08s, fill 0.15s;
-}
-.graph-node .node-text {
-  transition: font-size 0.08s;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-}
-.graph-node.dim { opacity: 0.12; }
-.graph-node.hidden { display: none; }
-.graph-node.dim .node-rect { opacity: 0.3; }
-.graph-node.highlight-prereq { opacity: 1 !important; }
-.graph-node.highlight-prereq .node-rect { fill: #3fb950 !important; }
-.graph-node.highlight-dep { opacity: 1 !important; }
-.graph-node.highlight-dep .node-rect { fill: #a371f7 !important; }
-.graph-node.highlight-self { opacity: 1 !important; }
-.graph-node.highlight-self .node-rect { fill: #f0883e !important; stroke: #f0883e !important; stroke-width: 1.5 !important; }
-.graph-node.highlight-self .node-text { font-weight: 700; }
-.graph-edge.dim { opacity: 0.08; }
-.graph-edge.highlight-prereq { stroke: #3fb950 !important; opacity: 1 !important; stroke-width: 2 !important; }
-.graph-edge.highlight-dep { stroke: #a371f7 !important; opacity: 1 !important; stroke-width: 2 !important; }
 
 
 /* Footer */
@@ -393,7 +367,7 @@ footer { display: none; }
 
 <button class="up-btn" id="up-btn" title="Scroll to top" onclick="document.getElementById('body-wrap').scrollTo({top:0,behavior:'smooth'})">↑</button>
 
-<script src="https://d3js.org/d3.v7.min.js"></script>
+<script src="https://unpkg.com/cytoscape@3.28.1/dist/cytoscape.min.js"></script>
 <script>
 // --- Data Loading ---
 let topics = [];
@@ -819,46 +793,40 @@ document.getElementById('hide-isolated').addEventListener('change', () => {
   saveFilterState();
 });
 
-// --- Graph (D3) ---
+// --- Graph (Cytoscape.js) ---
+let cy = null;
+let hoveredSlug = null;
+let graphNodes = [];
+
+const SUBJECT_COLORS = {
+  'Math': '#58a6ff', 'Computing': '#3fb950', 'English / Language Arts': '#d2991d',
+  'Science': '#f0883e', 'History / Social Studies': '#f85149', 'Arts': '#a371f7',
+  'Test Prep (SAT)': '#79c0ff', 'Quiz (Math)': '#56d364', 'Quiz (Other)': '#e3b341',
+  'Quiz (Humanities)': '#f78166', 'Quiz (Science)': '#ff7b72', 'Skill Check': '#d2a8ff',
+  'Diagnostic': '#8b949e', 'Translated (other)': '#6e7681', 'Content Check': '#c9d1d9'
+};
 
 function initGraph() {
   const panel = document.getElementById('graph-panel');
   const svgEl = document.getElementById('graph-svg');
-  const rect = panel.getBoundingClientRect();
-  const W = rect.width || 800, H = 340;
+  svgEl.style.display = 'none';
 
-  graphSvg = d3.select('#graph-svg')
-    .attr('viewBox', `0 0 ${W} ${H}`)
-    .attr('preserveAspectRatio', 'xMidYMid meet');
-
-  // Clear
-  graphSvg.selectAll('*').remove();
-
-  // Background rect to catch events + deselect on empty click
-  graphSvg.append('rect').attr('width', W).attr('height', H).attr('fill', 'none').attr('pointer-events', 'all')
-    .on('click', () => { if (expandedSlug) collapseAll(); });
-
-  graphG = graphSvg.append('g');
-
-  // Build positioned nodes
+  // Build elements
   const positioned = topics.filter(t => t.h !== null);
-  if (positioned.length === 0) return;
+  const nodes = positioned.map(t => ({
+    data: {
+      id: t.slug, label: t.name, code: t.code, subject: t.subject || 'Other',
+      prereqSlugs: t.prereqs_resolved ? t.prereqs_resolved.filter(p => p.code !== null).map(p => p.slug) : [],
+      depSlugs: t.depended_by ? t.depended_by.map(d => d.slug) : [],
+      isRoot: t.prereqs_resolved && t.prereqs_resolved.length === 0,
+      h: t.h, v: t.v
+    }
+  }));
 
-  const hMin = d3.min(positioned, d => d.h);
-  const hMax = d3.max(positioned, d => d.h);
-  const vMin = d3.min(positioned, d => d.v);
-  const vMax = d3.max(positioned, d => d.v);
-  const padX = (hMax - hMin) * 0.05 || 10;
-  const padY = (vMax - vMin) * 0.05 || 10;
-
-  const xScale = d3.scaleLinear().domain([hMin - padX, hMax + padX]).range([20, W - 20]);
-  const yScale = d3.scaleLinear().domain([vMin - padY, vMax + padY]).range([20, H - 20]);
-
-  // Build edge data
   const edgeSet = new Set();
-  const edgeData = [];
+  const edges = [];
   positioned.forEach(t => {
-    if (!t.prereqs_resolved || t.prereqs_resolved.length === 0) return;
+    if (!t.prereqs_resolved) return;
     t.prereqs_resolved.forEach(p => {
       if (p.code === null) return;
       const pt = topicByCode[p.code];
@@ -866,294 +834,145 @@ function initGraph() {
       const key = Math.min(t.code, p.code) + '-' + Math.max(t.code, p.code);
       if (edgeSet.has(key)) return;
       edgeSet.add(key);
-      edgeData.push({
-        x1: xScale(pt.h), y1: yScale(pt.v),
-        x2: xScale(t.h), y2: yScale(t.v),
-        fromSlug: pt.slug, toSlug: t.slug
-      });
+      edges.push({ data: { id: key, source: p.slug, target: t.slug } });
     });
   });
 
-  // Node data with prereq/dep slugs for highlighting
-  const SUBJECT_COLORS = {
-    'Math': '#58a6ff', 'Computing': '#3fb950', 'English / Language Arts': '#d2991d',
-    'Science': '#f0883e', 'History / Social Studies': '#f85149', 'Arts': '#a371f7',
-    'Test Prep (SAT)': '#79c0ff', 'Quiz (Math)': '#56d364', 'Quiz (Other)': '#e3b341',
-    'Quiz (Humanities)': '#f78166', 'Quiz (Science)': '#ff7b72', 'Skill Check': '#d2a8ff',
-    'Diagnostic': '#8b949e', 'Translated (other)': '#6e7681', 'Content Check': '#c9d1d9'
-  };
-  const defColor = '#8b949e';
-  function subjColor(s) { return SUBJECT_COLORS[s] || defColor; }
+  // Create cytoscape instance in the graph-panel div
+  cy = cytoscape({
+    container: document.getElementById('graph-panel'),
+    elements: { nodes, edges },
+    style: [
+      { selector: 'node', style: {
+        'label': 'data(label)',
+        'text-valign': 'center', 'text-halign': 'center',
+        'font-size': '8px', 'color': '#fff', 'text-outline-color': '#000', 'text-outline-width': 1,
+        'width': 60, 'height': 22,
+        'background-color': d => SUBJECT_COLORS[d.subject] || '#8b949e',
+        'shape': 'roundrectangle',
+        'text-wrap': 'wrap', 'text-max-width': '80px',
+        'font-family': '-apple-system, BlinkMacSystemFont, sans-serif',
+        'border-width': 0
+      }},
+      { selector: 'node:selected', style: { 'border-color': '#f0883e', 'border-width': 2 }},
+      { selector: 'node.highlight-self', style: { 'background-color': '#f0883e', 'border-color': '#f0883e', 'border-width': 2 }},
+      { selector: 'node.highlight-prereq', style: { 'background-color': '#3fb950' }},
+      { selector: 'node.highlight-dep', style: { 'background-color': '#a371f7' }},
+      { selector: 'node.dim', style: { 'opacity': 0.12 }},
+      { selector: 'node.hidden', style: { 'display': 'none' }},
+      { selector: 'edge', style: { 'line-color': '#4a5568', 'width': 1, 'curve-style': 'straight' }},
+      { selector: 'edge.dim', style: { 'opacity': 0.06 }},
+      { selector: 'edge.highlight-prereq', style: { 'line-color': '#3fb950', 'width': 2, 'opacity': 1 }},
+      { selector: 'edge.highlight-dep', style: { 'line-color': '#a371f7', 'width': 2, 'opacity': 1 }}
+    ],
+    layout: { name: 'preset', positions: undefined },
+    minZoom: 0.08, maxZoom: 30,
+    wheelSensitivity: 0.3,
+    autoungrabify: true, autounselectify: true
+  });
 
-  graphNodes = positioned.map(t => {
-    const prereqSlugs = t.prereqs_resolved ? t.prereqs_resolved.filter(p => p.code !== null).map(p => p.slug) : [];
-    const depSlugs = t.depended_by ? t.depended_by.map(d => d.slug) : [];
-    return {
-      h: t.h, v: t.v,
-      x: xScale(t.h), y: yScale(t.v),
-      slug: t.slug, name: t.name, code: t.code, subject: t.subject || 'Other',
-      isRoot: t.prereqs_resolved && t.prereqs_resolved.length === 0,
-      prereqSlugs, depSlugs
+  // Set preset positions from H/V data
+  const positions = {};
+  const hVals = positioned.map(t => t.h), vVals = positioned.map(t => t.v);
+  const hMin = Math.min(...hVals), hMax = Math.max(...hVals);
+  const vMin = Math.min(...vVals), vMax = Math.max(...vVals);
+  const padX = (hMax - hMin) * 0.05 || 10, padY = (vMax - vMin) * 0.05 || 10;
+  positioned.forEach(t => {
+    positions[t.slug] = {
+      x: (t.h - hMin + padX) / (hMax - hMin + 2*padX) * 2000 - 1000,
+      y: (t.v - vMin + padY) / (vMax - vMin + 2*padY) * 1200 - 600
     };
   });
 
-  // Slug → node lookup
-  const nodeBySlug = {};
-  graphNodes.forEach(n => { nodeBySlug[n.slug] = n; });
-
-  // --- Force simulation with link forces ---
-  const simNodes = graphNodes.map(n => ({ ...n, ox: n.x, oy: n.y }));
-  const slugToIdx = {};
-  simNodes.forEach((n, i) => { slugToIdx[n.slug] = i; });
-
-  // Build link data using node indices
-  const linkData = [];
-  edgeData.forEach(e => {
-    const si = slugToIdx[e.fromSlug];
-    const ti = slugToIdx[e.toSlug];
-    if (si !== undefined && ti !== undefined) linkData.push({ source: si, target: ti });
+  cy.nodes().forEach(n => {
+    const pos = positions[n.id()];
+    if (pos) n.position(pos);
   });
 
-  const simulation = d3.forceSimulation(simNodes)
-    .force('link', d3.forceLink(linkData).strength(0.25).distance(50))
-    .force('x', d3.forceX(d => d.ox).strength(0.02))
-    .force('y', d3.forceY(d => d.oy).strength(0.02))
-    .force('collide', d3.forceCollide(30))
-    .force('charge', d3.forceManyBody().strength(-60))
-    .stop();
+  // Run force layout with preset positions as initial
+  cy.layout({
+    name: 'cose',
+    animate: false,
+    nodeOverlap: 30,
+    nodeRepulsion: 20000,
+    idealEdgeLength: 80,
+    edgeElasticity: 0.3,
+    gravity: 0.2,
+    numIter: 300,
+    initialTemp: 200,
+    coolingFactor: 0.95,
+    positions: positions,
+    fit: true, padding: 30
+  }).run();
 
-  for (let i = 0; i < 400; i++) simulation.tick();
-
-  // Update graphNodes — no clamping, let nodes position freely
-  simNodes.forEach((sn, i) => {
-    graphNodes[i].x = sn.x;
-    graphNodes[i].y = sn.y;
-  });
-
-  // Rebuild edge data with new positions
-  edgeData.forEach(e => {
-    const from = simNodes.find(n => n.slug === e.fromSlug);
-    const to = simNodes.find(n => n.slug === e.toSlug);
-    if (from && to) { e.x1 = from.x; e.y1 = from.y; e.x2 = to.x; e.y2 = to.y; }
-  });
-
-  // Draw edges with class for CSS highlighting
-  graphG.append('g').attr('class', 'edges').selectAll('line')
-    .data(edgeData).join('line')
-    .attr('class', 'graph-edge')
-    .attr('x1', d => d.x1).attr('y1', d => d.y1)
-    .attr('x2', d => d.x2).attr('y2', d => d.y2)
-    .attr('stroke', '#4a5568').attr('stroke-width', 1.0);
-
-  // Draw nodes as rounded rects with embedded text
-  const nodeG = graphG.append('g').attr('class', 'nodes');
-
-  // Helper: wrap and measure text
-  function wrapLines(text, maxChars) {
-    const words = text.split(' ');
-    const lines = [];
-    let cur = '';
-    words.forEach(w => {
-      if (cur && (cur + ' ' + w).length > maxChars) { lines.push(cur); cur = w; }
-      else cur = cur ? cur + ' ' + w : w;
-    });
-    if (cur) lines.push(cur);
-    return lines;
-  }
-
-  const nodeEnter = nodeG.selectAll('g.graph-node').data(graphNodes).join('g')
-    .attr('class', 'graph-node')
-    .attr('data-slug', d => d.slug)
-    .attr('transform', d => `translate(${d.x},${d.y})`)
-    .attr('style', 'cursor:pointer')
-    .on('click', (e, d) => { e.stopPropagation(); navigateToTopic(d.slug); scrollTableTo(d.slug); })
-    .on('mouseenter', (e, d) => { hoveredSlug = d.slug; applyHighlights(); })
-    .on('mouseleave', () => { hoveredSlug = null; applyHighlights(); });
-
-  // Rounded rect
-  nodeEnter.append('rect')
-    .attr('class', 'node-rect')
-    .attr('x', -20).attr('y', -7)
-    .attr('width', 40).attr('height', 14)
-    .attr('rx', 4).attr('ry', 4)
-    .attr('fill', d => subjColor(d.subject))
-    .attr('stroke', 'none').attr('stroke-width', 0.5);
-
-  // Text inside rect
-  nodeEnter.append('text')
-    .attr('class', 'node-text')
-    .attr('text-anchor', 'middle')
-    .attr('dy', '0.35em')
-    .attr('font-size', '6px')
-    .attr('fill', '#fff')
-    .attr('pointer-events', 'none')
-    .text(d => d.name.length > 18 ? d.name.slice(0, 16) + '…' : d.name);
-
-  // Hover tooltip with subject
-  nodeEnter.append('title').text(d => `${d.name}\nSubject: ${d.subject} (#${d.code})`);
-
-  // Store wrapped lines for full-name rendering at high zoom
-  graphNodes.forEach(d => { d._lines = wrapLines(d.name, 34); });
-
-  // D3 zoom with tiered node resizing
-  let initTransform;
-  graphZoom = d3.zoom()
-    .scaleExtent([0.08, 30])
-    .on('zoom', (event) => {
-      graphG.attr('transform', event.transform);
-      resizeNodes(event.transform.k);
-    });
-
-  graphSvg.call(graphZoom);
-
-  // Initial transform — fit the expanded layout with breathing room
-  const bbox = graphG.node().getBBox();
-  const scale = Math.min(W / bbox.width, H / bbox.height, 1) * 0.85;
-  const tx = (W - bbox.width * scale) / 2 - bbox.x * scale;
-  const ty = (H - bbox.height * scale) / 2 - bbox.y * scale;
-  initTransform = d3.zoomIdentity.translate(tx, ty).scale(scale);
-  graphSvg.call(graphZoom.transform, initTransform);
-
-  // Double-click to reset zoom
-  graphSvg.on('dblclick.zoom', () => {
-    graphSvg.transition().duration(300).call(graphZoom.transform, initTransform);
-  });
-}
-
-function wrapLines2(text, maxChars) {
-  const words = text.split(' ');
-  const lines = [];
-  let cur = '';
-  words.forEach(w => {
-    if (cur && (cur + ' ' + w).length > maxChars) { lines.push(cur); cur = w; }
-    else cur = cur ? cur + ' ' + w : w;
-  });
-  if (cur) lines.push(cur);
-  return lines;
-}
-
-function resizeNodes(k) {
-  // Tiered node sizing — text always visible, two-line at all tiers:
-  //   k < 4    → two-line pill (w=60 h=20, 5px font, 2-line, ~10 chars/line)
-  //   k 4-10   → medium (w=100 h=22, 7px font, 2-line, ~20 chars/line)
-  //   k > 10   → full (auto-w, 8px multiline, 28 char wrap)
-  graphG.select('.nodes').selectAll('.graph-node').each(function(d) {
-    const g = d3.select(this);
-    const rect = g.select('.node-rect');
-    const text = g.select('.node-text');
-
-    if (k < 4) {
-      const lines = wrapLines2(d.name, 18);
-      const show = lines.slice(0, 2);
-      if (lines.length > 2) show[1] = show[1].slice(0, 14) + '…';
-      const maxChars = Math.max(...show.map(l => l.length), 6);
-      const w = Math.max(50, maxChars * 5 * 0.75 + 12);
-      const h = show.length * 10 + 4;
-      rect.attr('width', w).attr('height', h).attr('x', -w/2).attr('y', -h/2).attr('rx', 4);
-      text.attr('font-size', '5px').text(null);
-      text.selectAll('tspan').remove();
-      show.forEach((line, i) => {
-        text.append('tspan').attr('x', 0).attr('dy', i === 0 ? '-0.1em' : '1.1em').text(line);
-      });
-    } else if (k < 10) {
-      const lines = wrapLines2(d.name, 28);
-      const show = lines.slice(0, 2);
-      if (lines.length > 2) show[1] = show[1].slice(0, 24) + '…';
-      const maxChars = Math.max(...show.map(l => l.length), 8);
-      const w = Math.max(70, maxChars * 7 * 0.7 + 16);
-      const h = show.length * 12 + 6;
-      rect.attr('width', w).attr('height', h).attr('x', -w/2).attr('y', -h/2).attr('rx', 4);
-      text.attr('font-size', '7px').text(null);
-      text.selectAll('tspan').remove();
-      show.forEach((line, i) => {
-        text.append('tspan').attr('x', 0).attr('dy', i === 0 ? '-0.1em' : '1.1em').text(line);
-      });
-    } else {
-      const lines = d._lines || [d.name];
-      const maxLineLen = Math.max(...lines.map(l => l.length));
-      const w = Math.max(60, Math.min(200, maxLineLen * 8));
-      const h = lines.length * 13 + 8;
-      rect.attr('width', w).attr('height', h).attr('x', -w/2).attr('y', -h/2).attr('rx', 5);
-      text.attr('font-size', '8px').text(null);
-      text.selectAll('tspan').remove();
-      lines.forEach((line, i) => {
-        text.append('tspan').attr('x', 0).attr('dy', i === 0 ? '-0.1em' : '1.1em').text(line);
-      });
+  // Events
+  cy.on('tap', e => {
+    const node = e.target;
+    if (node === cy) { if (expandedSlug) collapseAll(); return; }
+    if (node.isNode()) {
+      navigateToTopic(node.id());
+      scrollTableTo(node.id());
     }
   });
-}
 
-// --- Graph state ---
-let graphSvg, graphG, graphZoom;
-let graphNodes = [];
-let hoveredSlug = null;
+  cy.on('mouseover', 'node', e => {
+    hoveredSlug = e.target.id();
+    applyHighlights();
+  });
+  cy.on('mouseout', 'node', () => {
+    hoveredSlug = null;
+    applyHighlights();
+  });
+
+  // dblclick to fit
+  cy.on('dblclick', () => cy.fit(undefined, 30));
+}
 
 function applyHighlights() {
-  if (!graphG) return;
+  if (!cy) return;
   const q = document.getElementById('search').value.toLowerCase().trim();
-  const filtered = getFiltered();
-  const filteredSlugs = new Set(filtered.map(t => t.slug));
-
-  // Determine the active slug: hovered > expanded
-  const activeSlug = hoveredSlug || expandedSlug;
-  let prereqSet = new Set();
-  let depSet = new Set();
-
-  if (activeSlug) {
-    const node = graphNodes.find(n => n.slug === activeSlug);
-    if (node) {
-      node.prereqSlugs.forEach(s => prereqSet.add(s));
-      node.depSlugs.forEach(s => depSet.add(s));
-    }
-    prereqSet.delete(activeSlug);
-    depSet.delete(activeSlug);
-  }
-
-  // Update nodes
   const hideIsolated = document.getElementById('hide-isolated').checked;
-  graphG.select('.nodes').selectAll('.graph-node')
-    .attr('class', d => {
-      let cls = 'graph-node';
-      // Hide isolates when filter is on
-      if (hideIsolated && d.prereqSlugs.length === 0 && d.depSlugs.length === 0) {
-        cls += ' hidden';
-        return cls;
+  const activeSlug = hoveredSlug || expandedSlug;
+
+  cy.batch(() => {
+    cy.nodes().forEach(n => {
+      const id = n.id();
+      const prereqSlugs = n.data('prereqSlugs') || [];
+      const depSlugs = n.data('depSlugs') || [];
+
+      n.removeClass('highlight-self highlight-prereq highlight-dep dim hidden');
+
+      if (hideIsolated && prereqSlugs.length === 0 && depSlugs.length === 0) {
+        n.addClass('hidden'); return;
       }
+
       if (activeSlug) {
-        if (d.slug === activeSlug) cls += ' highlight-self';
-        else if (prereqSet.has(d.slug)) cls += ' highlight-prereq';
-        else if (depSet.has(d.slug)) cls += ' highlight-dep';
-        else cls += ' dim';
-      } else if (q && !filteredSlugs.has(d.slug)) {
-        cls += ' dim';
+        if (id === activeSlug) n.addClass('highlight-self');
+        else {
+          const an = cy.getElementById(activeSlug);
+          if (an.length && an.data('prereqSlugs').includes(id)) n.addClass('highlight-prereq');
+          else if (an.length && an.data('depSlugs').includes(id)) n.addClass('highlight-dep');
+          else n.addClass('dim');
+        }
+      } else if (q && !n.data('label').toLowerCase().includes(q) && !id.toLowerCase().includes(q)) {
+        n.addClass('dim');
       }
-      return cls;
     });
 
-  // Update edges
-  graphG.select('.edges').selectAll('.graph-edge')
-    .attr('class', d => {
-      let cls = 'graph-edge';
-      if (activeSlug) {
-        const hitsPrereq = prereqSet.has(d.fromSlug) && d.toSlug === activeSlug;
-        const hitsDep = depSet.has(d.toSlug) && d.fromSlug === activeSlug;
-        if (hitsPrereq) cls += ' highlight-prereq';
-        else if (hitsDep) cls += ' highlight-dep';
-        else cls += ' dim';
-      } else if (q && !filteredSlugs.has(d.fromSlug) && !filteredSlugs.has(d.toSlug)) {
-        cls += ' dim';
-      }
-      return cls;
+    cy.edges().forEach(e => {
+      e.removeClass('highlight-prereq highlight-dep dim');
+      if (!activeSlug) return;
+      const src = e.source().id(), tgt = e.target().id();
+      if (tgt === activeSlug && cy.getElementById(activeSlug).data('prereqSlugs').includes(src))
+        e.addClass('highlight-prereq');
+      else if (src === activeSlug && cy.getElementById(activeSlug).data('depSlugs').includes(tgt))
+        e.addClass('highlight-dep');
+      else e.addClass('dim');
     });
-
-  // Update node sizing for current zoom
-  const t = d3.zoomTransform(graphSvg.node());
-  resizeNodes(t.k);
+  });
 }
 
-function renderGraph() {
-  applyHighlights();
-}
+function renderGraph() { applyHighlights(); }
 
 // Horizontal scroll sync: body-wrap scroll → header-table scrollLeft
 (function setupScrollSync() {
@@ -1174,6 +993,7 @@ function renderGraph() {
   let dragging = false, startY, startH;
 
   panel.style.height = '380px';
+  panel.style.width = '100%';
 
   handle.addEventListener('mousedown', e => {
     dragging = true; startY = e.clientY;
