@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khan Academy Knowledge Map Explorer</title>
+<style>
+:root {
+  --bg: #0d1117;
+  --surface: #161b22;
+  --border: #30363d;
+  --text: #c9d1d9;
+  --text-muted: #8b949e;
+  --accent: #58a6ff;
+  --accent-glow: rgba(88,166,255,0.12);
+  --yellow: #d2991d;
+  --green: #3fb950;
+  --red: #f85149;
+  --purple: #a371f7;
+  --radius-sm: 6px;
+  --radius: 8px;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+  min-height: 100vh;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Header */
+header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 16px 24px;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+header h1 { font-size: 18px; font-weight: 600; margin-bottom: 4px; }
+header .stats { font-size: 12px; color: var(--text-muted); }
+
+/* Toolbar */
+.toolbar {
+  padding: 12px 24px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  background: var(--bg);
+  position: sticky;
+  top: 72px;
+  z-index: 49;
+  border-bottom: 1px solid var(--border);
+}
+.toolbar input[type="text"] {
+  flex: 1;
+  min-width: 200px;
+  padding: 8px 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  font-size: 13px;
+  outline: none;
+}
+.toolbar input[type="text"]:focus { border-color: var(--accent); }
+.toolbar input[type="text"]::placeholder { color: var(--text-muted); }
+.toolbar .result-count { font-size: 12px; color: var(--text-muted); white-space: nowrap; }
+
+/* Breadcrumb bar */
+.back-bar {
+  display: none;
+  padding: 8px 24px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+  position: sticky;
+  top: 120px;
+  z-index: 48;
+}
+.back-bar.visible { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.back-bar .crumb { color: var(--accent); cursor: pointer; }
+.back-bar .crumb:hover { text-decoration: underline; }
+.back-bar .sep { color: var(--text-muted); }
+.back-bar .current { font-weight: 600; color: var(--text); }
+
+/* Table wrapper */
+.table-wrap {
+  overflow-x: auto;
+  margin: 0;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  min-width: 700px;
+}
+thead { position: sticky; top: 120px; z-index: 47; }
+thead.has-breadcrumb { top: 148px; }
+th {
+  background: var(--surface);
+  color: var(--text-muted);
+  font-weight: 600;
+  text-align: left;
+  padding: 10px 16px;
+  border-bottom: 2px solid var(--border);
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+}
+th:hover { color: var(--text); }
+th .sort-arrow { font-size: 10px; margin-left: 4px; opacity: 0.5; }
+th.sorted .sort-arrow { opacity: 1; color: var(--accent); }
+
+/* Table rows */
+td { padding: 10px 16px; border-bottom: 1px solid var(--border); vertical-align: top; }
+tr.row-main { cursor: pointer; transition: background 0.1s; }
+tr.row-main:hover { background: var(--accent-glow); }
+tr.row-main.expanded { background: rgba(88,166,255,0.08); }
+
+.col-code { width: 50px; color: var(--text-muted); font-variant-numeric: tabular-nums; text-align: right; }
+.col-name { font-weight: 500; min-width: 250px; }
+.col-name .slug { display: block; font-size: 11px; color: var(--text-muted); font-weight: 400; margin-top: 2px; }
+
+/* Badges */
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.badge-root { background: rgba(63,185,80,0.15); color: var(--green); }
+.badge-deps { background: rgba(88,166,255,0.12); color: var(--accent); cursor: pointer; }
+.badge-deps:hover { background: rgba(88,166,255,0.25); text-decoration: underline; }
+.badge-dep-count { background: rgba(163,113,247,0.12); color: var(--purple); }
+.badge-unknown { background: rgba(248,81,73,0.12); color: var(--red); }
+
+.prereq-list { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.prereq-list .sep { color: var(--text-muted); font-size: 10px; }
+
+/* Detail row */
+tr.row-detail { display: none; }
+tr.row-detail.open { display: table-row; }
+tr.row-detail td {
+  padding: 16px 24px;
+  background: rgba(22,27,34,0.6);
+  border-bottom: 2px solid var(--border);
+}
+.detail-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+.detail-section h4 {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+.detail-section .val { font-size: 13px; }
+.detail-section .dep-link {
+  display: inline-block;
+  color: var(--accent);
+  cursor: pointer;
+  padding: 2px 6px;
+  border-radius: 4px;
+  margin: 1px 2px;
+  font-size: 12px;
+}
+.detail-section .dep-link:hover { background: var(--accent-glow); text-decoration: underline; }
+
+/* Highlight */
+em.highlight {
+  background: rgba(210,153,29,0.3);
+  color: var(--yellow);
+  font-style: normal;
+  border-radius: 2px;
+  padding: 0 1px;
+}
+
+/* No results */
+.empty { text-align: center; padding: 60px 24px; color: var(--text-muted); }
+.empty strong { display: block; font-size: 16px; margin-bottom: 8px; }
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 11px;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border);
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Khan Academy Knowledge Map</h1>
+  <div class="stats" id="stats">Loading…</div>
+</header>
+
+<div class="toolbar" id="toolbar">
+  <input type="text" id="search" placeholder="Search by name or slug…" autocomplete="off">
+  <span class="result-count" id="result-count"></span>
+</div>
+
+<div class="back-bar" id="back-bar">
+  <span id="back-path"></span>
+</div>
+
+<div class="table-wrap">
+  <table>
+    <thead id="thead">
+      <tr>
+        <th class="col-code" data-col="code">#<span class="sort-arrow">▼</span></th>
+        <th class="col-name" data-col="name">Topic<span class="sort-arrow">▼</span></th>
+        <th data-col="prereqs">Prerequisites<span class="sort-arrow">▼</span></th>
+        <th data-col="deps">Depended By<span class="sort-arrow">▼</span></th>
+        <th data-col="pos">Position<span class="sort-arrow">▼</span></th>
+      </tr>
+    </thead>
+    <tbody id="tbody"></tbody>
+  </table>
+</div>
+
+<div class="empty" id="empty" style="display:none">
+  <strong>No topics match</strong>
+  Try a different search term
+</div>
+
+<footer>
+  Data from Khan Academy knowledge map &middot; Built with Hermes Agent
+</footer>
+
+<script>
+// --- Data Loading ---
+let topics = [];
+let topicBySlug = {};
+let topicByCode = {};
+let navStack = [];
+let suppressingHash = false;
+
+async function init() {
+  const resp = await fetch('./data/topics.json');
+  topics = await resp.json();
+  topics.forEach(t => {
+    topicBySlug[t.slug] = t;
+    topicByCode[t.code] = t;
+  });
+  document.getElementById('stats').textContent =
+    `${topics.length} topics · ${topics.filter(t=>t.prereqs===[]).length} roots · ${topics.filter(t=>t.prereqs!==null&&t.prereqs!==[]).length} with dependencies`;
+  loadFilterState();
+  render();
+}
+
+// --- Sort ---
+let sortCol = 'code';
+let sortDir = 1;
+document.getElementById('thead').addEventListener('click', e => {
+  const th = e.target.closest('th');
+  if (!th) return;
+  const col = th.dataset.col;
+  if (col === sortCol) sortDir *= -1;
+  else { sortCol = col; sortDir = 1; }
+  document.querySelectorAll('th').forEach(h => h.classList.remove('sorted'));
+  th.classList.add('sorted');
+  const arrows = {1:'▲','-1':'▼'};
+  th.querySelector('.sort-arrow').textContent = arrows[sortDir] || '▼';
+  render();
+  saveFilterState();
+});
+
+// --- Filtering ---
+function getFiltered() {
+  const q = document.getElementById('search').value.toLowerCase().trim();
+  let filtered = [...topics];
+  if (q) {
+    filtered = filtered.filter(t =>
+      t.name.toLowerCase().includes(q) ||
+      t.slug.toLowerCase().includes(q)
+    );
+  }
+  return filtered;
+}
+
+// --- Sort ---
+function sortTopics(list) {
+  return list.sort((a, b) => {
+    let va, vb;
+    switch (sortCol) {
+      case 'code': va = a.code; vb = b.code; break;
+      case 'name': va = a.name.toLowerCase(); vb = b.name.toLowerCase(); break;
+      case 'prereqs': va = a.prereqs_resolved ? a.prereqs_resolved.length : -1; vb = b.prereqs_resolved ? b.prereqs_resolved.length : -1; break;
+      case 'deps': va = a.dep_count; vb = b.dep_count; break;
+      case 'pos': va = a.h !== null ? a.h : 999; vb = b.h !== null ? b.h : 999; break;
+      default: return 0;
+    }
+    if (va < vb) return -1 * sortDir;
+    if (va > vb) return 1 * sortDir;
+    return (a.code - b.code) * sortDir;
+  });
+}
+
+// --- Escape ---
+function esc(s) {
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+// --- Highlight ---
+function hl(text, q) {
+  if (!q) return esc(text);
+  const re = new RegExp(`(${q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')})`,'gi');
+  return esc(text).replace(/(<[^>]*>)/g,'\x00$1\x00').replace(re, (m) => `<em class="highlight">${esc(m)}</em>`).replace(/\x00(.*?)\x00/g, '$1');
+}
+
+// --- Render ---
+let expandedSlug = null;
+
+function render() {
+  const q = document.getElementById('search').value.toLowerCase().trim();
+  const filtered = sortTopics(getFiltered());
+  const tbody = document.getElementById('tbody');
+  const empty = document.getElementById('empty');
+
+  if (filtered.length === 0) {
+    tbody.innerHTML = '';
+    empty.style.display = 'block';
+    document.getElementById('result-count').textContent = '0 results';
+    return;
+  }
+  empty.style.display = 'none';
+  document.getElementById('result-count').textContent = `${filtered.length} of ${topics.length} topics`;
+
+  let html = '';
+  filtered.forEach(t => {
+    const isExpanded = t.slug === expandedSlug;
+    const isRoot = t.prereqs === [];
+    const hasNoDeppos = t.prereqs === null;
+
+    // Prereq badges
+    let prereqHtml = '';
+    if (isRoot) {
+      prereqHtml = '<span class="badge badge-root">root</span>';
+    } else if (hasNoDeppos) {
+      prereqHtml = '<span class="badge badge-unknown">unknown</span>';
+    } else if (t.prereqs_resolved && t.prereqs_resolved.length > 0) {
+      prereqHtml = '<div class="prereq-list">' + t.prereqs_resolved.map(p =>
+        `<span class="badge badge-deps" data-nav="${esc(p.slug)}" title="${esc(p.name)}">${hl(p.name,q)}</span>`
+      ).join('') + '</div>';
+    } else {
+      prereqHtml = '<span class="badge badge-root">none</span>';
+    }
+
+    // Dep count badge
+    let depHtml = t.dep_count > 0
+      ? `<span class="badge badge-dep-count">${t.dep_count} topic${t.dep_count>1?'s':''}</span>`
+      : '<span style="color:var(--text-muted);font-size:12px">—</span>';
+
+    // Position
+    let posHtml = t.h !== null
+      ? `<span style="font-size:12px;color:var(--text-muted)">H:${t.h} V:${t.v}</span>`
+      : '<span style="color:var(--text-muted);font-size:12px">—</span>';
+
+    html += `<tr class="row-main${isExpanded?' expanded':''}" data-slug="${esc(t.slug)}" data-code="${t.code}">
+      <td class="col-code">${t.code}</td>
+      <td class="col-name">
+        ${hl(t.name, q)}
+        <span class="slug">${hl(t.slug, q)}</span>
+      </td>
+      <td>${prereqHtml}</td>
+      <td>${depHtml}</td>
+      <td>${posHtml}</td>
+    </tr>`;
+
+    // Detail row
+    html += `<tr class="row-detail${isExpanded?' open':''}" data-slug="${esc(t.slug)}">
+      <td colspan="5">
+        <div class="detail-grid">
+          <div class="detail-section">
+            <h4>📋 Topic Info</h4>
+            <div class="val"><strong>Code:</strong> ${t.code}</div>
+            <div class="val"><strong>Slug:</strong> <code style="font-size:11px;color:var(--accent)">${esc(t.slug)}</code></div>
+            <div class="val"><strong>Position:</strong> ${posHtml}</div>
+          </div>
+          <div class="detail-section">
+            <h4>⬆️ Prerequisites (${isRoot ? '0' : hasNoDeppos ? '?' : t.prereqs_resolved.length})</h4>
+            <div class="val">${prereqHtml}</div>
+          </div>
+          <div class="detail-section">
+            <h4>⬇️ Depended By (${t.dep_count})</h4>
+            <div class="val">
+              ${t.depended_by.length === 0
+                ? '<span style="color:var(--text-muted);font-size:12px">No topics depend on this</span>'
+                : t.depended_by.map(d =>
+                    `<span class="dep-link" data-nav="${esc(d.slug)}">${esc(d.name)} <span style="color:var(--text-muted);font-size:10px">#${d.code}</span></span>`
+                  ).join('')}
+            </div>
+          </div>
+        </div>
+      </td>
+    </tr>`;
+  });
+
+  tbody.innerHTML = html;
+
+  // Bind events
+  tbody.querySelectorAll('tr.row-main').forEach(row => {
+    row.addEventListener('click', () => {
+      const slug = row.dataset.slug;
+      if (expandedSlug === slug) {
+        collapseAll();
+      } else {
+        expandTopic(slug, true);
+      }
+    });
+  });
+
+  // Clickable prereq badges
+  tbody.querySelectorAll('.badge-deps[data-nav]').forEach(el => {
+    el.addEventListener('click', e => {
+      e.stopPropagation();
+      navigateToTopic(el.dataset.nav);
+    });
+  });
+
+  // Clickable dep links in detail
+  tbody.querySelectorAll('.dep-link[data-nav]').forEach(el => {
+    el.addEventListener('click', e => {
+      e.stopPropagation();
+      navigateToTopic(el.dataset.nav);
+    });
+  });
+
+  // Adjust thead sticky offset
+  const thead = document.getElementById('thead');
+  thead.classList.toggle('has-breadcrumb', navStack.length > 1);
+}
+
+function collapseAll() {
+  expandedSlug = null;
+  saveFilterState();
+  render();
+}
+
+function expandTopic(slug, pushNav) {
+  // Make sure it's in the current filtered set
+  const row = document.querySelector(`tr.row-main[data-slug="${CSS.escape(slug)}"]`);
+  if (!row) {
+    // Not visible — clear search and re-render
+    document.getElementById('search').value = '';
+    expandedSlug = slug;
+    if (pushNav) pushHash(slug);
+    render();
+    // Scroll after render
+    setTimeout(() => {
+      const r = document.querySelector(`tr.row-main[data-slug="${CSS.escape(slug)}"]`);
+      if (r) r.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }, 50);
+    return;
+  }
+  expandedSlug = slug;
+  if (pushNav) pushHash(slug);
+  render();
+  row.scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+
+function navigateToTopic(slug) {
+  expandTopic(slug, true);
+}
+
+// --- Navigation stack ---
+function pushHash(slug) {
+  const t = topicBySlug[slug];
+  if (!t) return;
+  // Avoid duplicates at top
+  if (navStack.length > 0 && navStack[navStack.length-1].slug === slug) return;
+  navStack.push({ slug, name: t.name });
+  suppressingHash = true;
+  window.location.hash = 'topic=' + slug;
+  suppressingHash = false;
+  updateBreadcrumb();
+}
+
+function clearHash() {
+  navStack = [];
+  suppressingHash = true;
+  window.location.hash = '';
+  suppressingHash = false;
+  updateBreadcrumb();
+}
+
+function updateBreadcrumb() {
+  const bar = document.getElementById('back-bar');
+  const path = document.getElementById('back-path');
+  if (navStack.length <= 1) {
+    bar.classList.remove('visible');
+    return;
+  }
+  bar.classList.add('visible');
+  let html = '';
+  for (let i = 0; i < navStack.length; i++) {
+    if (i > 0) html += ' <span class="sep">→</span> ';
+    if (i < navStack.length - 1) {
+      html += `<span class="crumb" data-nav="${esc(navStack[i].slug)}">${esc(navStack[i].name)}</span>`;
+    } else {
+      html += `<span class="current">${esc(navStack[i].name)}</span>`;
+    }
+  }
+  path.innerHTML = html;
+  path.querySelectorAll('.crumb').forEach(el => {
+    el.addEventListener('click', () => goBackTo(el.dataset.nav));
+  });
+  // Adjust thead sticky
+  document.getElementById('thead').classList.add('has-breadcrumb');
+}
+
+function goBackTo(slug) {
+  const idx = navStack.findIndex(e => e.slug === slug);
+  if (idx >= 0) {
+    navStack = navStack.slice(0, idx + 1);
+    const t = navStack[navStack.length - 1];
+    expandedSlug = t.slug;
+    suppressingHash = true;
+    window.location.hash = 'topic=' + t.slug;
+    suppressingHash = false;
+    render();
+    updateBreadcrumb();
+    const row = document.querySelector(`tr.row-main[data-slug="${CSS.escape(t.slug)}"]`);
+    if (row) row.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+}
+
+// --- URL state ---
+function saveFilterState() {
+  const q = document.getElementById('search').value.trim();
+  const params = new URLSearchParams();
+  if (q) params.set('q', q);
+  if (sortCol !== 'code') params.set('sort', sortCol);
+  if (sortDir !== 1) params.set('dir', sortDir);
+  const qs = params.toString();
+  const hash = expandedSlug ? `topic=${expandedSlug}` : '';
+  window.history.replaceState(null, '', qs ? `?${qs}${hash?'#'+hash:''}` : (hash ? `#${hash}` : '/'));
+}
+
+function loadFilterState() {
+  const params = new URLSearchParams(window.location.search);
+  const q = params.get('q');
+  if (q) document.getElementById('search').value = q;
+  const s = params.get('sort');
+  if (s) sortCol = s;
+  const d = params.get('dir');
+  if (d) sortDir = parseInt(d);
+
+  // Restore sort arrow
+  document.querySelectorAll('th').forEach(h => h.classList.remove('sorted'));
+  const activeTh = document.querySelector(`th[data-col="${sortCol}"]`);
+  if (activeTh) {
+    activeTh.classList.add('sorted');
+    const arrows = {1:'▲','-1':'▼'};
+    activeTh.querySelector('.sort-arrow').textContent = arrows[sortDir] || '▼';
+  }
+
+  const hash = window.location.hash;
+  if (hash.startsWith('#topic=')) {
+    const slug = hash.replace('#topic=', '');
+    if (topicBySlug[slug]) {
+      navStack = [{ slug, name: topicBySlug[slug].name }];
+      expandedSlug = slug;
+      updateBreadcrumb();
+    }
+  }
+}
+
+// --- Hash change ---
+window.addEventListener('hashchange', () => {
+  if (suppressingHash) return;
+  const hash = window.location.hash;
+  if (hash.startsWith('#topic=')) {
+    const slug = hash.replace('#topic=', '');
+    if (topicBySlug[slug]) {
+      navStack = [{ slug, name: topicBySlug[slug].name }];
+      expandedSlug = slug;
+      render();
+      updateBreadcrumb();
+      const row = document.querySelector(`tr.row-main[data-slug="${CSS.escape(slug)}"]`);
+      if (row) row.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  } else {
+    collapseAll();
+  }
+});
+
+// --- Keyboard ---
+document.addEventListener('keydown', e => {
+  if ((e.ctrlKey || e.metaKey) && e.key === 'k') {
+    e.preventDefault();
+    document.getElementById('search').focus();
+  }
+  if (e.key === 'Escape') {
+    collapseAll();
+  }
+});
+
+// --- Search input ---
+let searchTimer;
+document.getElementById('search').addEventListener('input', () => {
+  clearTimeout(searchTimer);
+  searchTimer = setTimeout(() => {
+    expandedSlug = null;
+    render();
+    saveFilterState();
+  }, 150);
+});
+
+// --- Init ---
+init();
+</script>
+</body>
+</html>
