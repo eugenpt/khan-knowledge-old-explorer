@@ -1,2 +1,3 @@
 serve.py
 __pycache__/
+*.js\n!serve.py\ndata/graph/\ndata/analysis/\ndata/raw/\nmaps.css\nraw-archive.html\ngraph-data.json
