@@ -2,6 +2,7 @@ serve.py
 graph-data.json
 classify.py
 classify2.py
+merge_topics.py
 data/graph/
 data/analysis/
 data/raw/
