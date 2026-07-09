@@ -1,8 +1,6 @@
 serve.py
-graph-data.json
-classify.py
-classify2.py
-merge_topics.py
+*.py
+!serve.py
 *.json
 !data/topics.json
 data/graph/
