@@ -99,9 +99,9 @@ table {
   font-size: 13px;
   min-width: 700px;
 }
-thead { position: sticky; top: 120px; z-index: 47; }
-thead.has-breadcrumb { top: 148px; }
-th {
+thead th {
+  position: sticky;
+  top: var(--thead-top, 112px);
   background: var(--surface);
   color: var(--text-muted);
   font-weight: 600;
@@ -111,6 +111,7 @@ th {
   cursor: pointer;
   user-select: none;
   white-space: nowrap;
+  z-index: 47;
 }
 th:hover { color: var(--text); }
 th .sort-arrow { font-size: 10px; margin-left: 4px; opacity: 0.5; }
@@ -255,6 +256,8 @@ async function init() {
     `${topics.length} topics · ${topics.filter(t=>t.prereqs_resolved&&t.prereqs_resolved.length===0).length} roots · ${topics.filter(t=>t.prereqs_resolved!==null&&t.prereqs_resolved.length>0).length} with dependencies`;
   loadFilterState();
   render();
+  updateTheadTop();
+  window.addEventListener('resize', updateTheadTop);
 }
 
 // --- Sort ---
@@ -436,8 +439,17 @@ function render() {
   });
 
   // Adjust thead sticky offset
-  const thead = document.getElementById('thead');
-  thead.classList.toggle('has-breadcrumb', navStack.length > 1);
+  updateTheadTop();
+}
+
+function updateTheadTop() {
+  const header = document.querySelector('header');
+  const toolbar = document.getElementById('toolbar');
+  const bar = document.getElementById('back-bar');
+  const h = (header ? header.offsetHeight : 72)
+          + (toolbar ? toolbar.offsetHeight : 48)
+          + (bar.classList.contains('visible') ? bar.offsetHeight : 0);
+  document.documentElement.style.setProperty('--thead-top', h + 'px');
 }
 
 function collapseAll() {
@@ -498,6 +510,7 @@ function updateBreadcrumb() {
   const path = document.getElementById('back-path');
   if (navStack.length <= 1) {
     bar.classList.remove('visible');
+    updateTheadTop();
     return;
   }
   bar.classList.add('visible');
@@ -515,7 +528,7 @@ function updateBreadcrumb() {
     el.addEventListener('click', () => goBackTo(el.dataset.nav));
   });
   // Adjust thead sticky
-  document.getElementById('thead').classList.add('has-breadcrumb');
+  updateTheadTop();
 }
 
 function goBackTo(slug) {
