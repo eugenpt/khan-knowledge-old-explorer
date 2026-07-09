@@ -997,26 +997,22 @@ function initGraph() {
 }
 
 function resizeNodes(k) {
-  // Tiered node sizing:
-  //   k < 3    → tiny pill (no text)
-  //   k 3-7    → small pill (w=50 h=14, 6px font, ~20 chars)
-  //   k 7-14   → medium (w=80 h=16, 7px font, ~40 chars)
-  //   k > 14   → full (auto-w, 8px multiline, 28 char wrap)
+  // Tiered node sizing — text always visible:
+  //   k < 4    → small pill (w=55 h=12, 5px font, ~12 chars)
+  //   k 4-10   → medium (w=90 h=15, 7px font, ~30 chars)
+  //   k > 10   → full (auto-w, 8px multiline, 28 char wrap)
   graphG.select('.nodes').selectAll('.graph-node').each(function(d) {
     const g = d3.select(this);
     const rect = g.select('.node-rect');
     const text = g.select('.node-text');
 
-    if (k < 3) {
-      rect.attr('width', 24).attr('height', 9).attr('x', -12).attr('y', -4.5).attr('rx', 3);
-      text.attr('font-size', '4px').text('');
-    } else if (k < 7) {
-      const txt = d.name.length > 20 ? d.name.slice(0, 18) + '…' : d.name;
-      rect.attr('width', 50).attr('height', 13).attr('x', -25).attr('y', -6.5).attr('rx', 4);
-      text.attr('font-size', '6px').text(txt);
-    } else if (k < 14) {
-      const txt = d.name.length > 40 ? d.name.slice(0, 38) + '…' : d.name;
-      rect.attr('width', 80).attr('height', 15).attr('x', -40).attr('y', -7.5).attr('rx', 4);
+    if (k < 4) {
+      const txt = d.name.length > 12 ? d.name.slice(0, 10) + '…' : d.name;
+      rect.attr('width', 55).attr('height', 12).attr('x', -27.5).attr('y', -6).attr('rx', 3);
+      text.attr('font-size', '5px').text(txt);
+    } else if (k < 10) {
+      const txt = d.name.length > 30 ? d.name.slice(0, 28) + '…' : d.name;
+      rect.attr('width', 90).attr('height', 15).attr('x', -45).attr('y', -7.5).attr('rx', 4);
       text.attr('font-size', '7px').text(txt);
     } else {
       const lines = d._lines || [d.name];
