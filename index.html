@@ -88,6 +88,8 @@ header .stats { font-size: 12px; color: var(--text-muted); }
   outline: none; cursor: pointer; max-width: 160px;
 }
 .filter-group select:focus { border-color: var(--accent); }
+.filter-check { display: flex; align-items: center; gap: 4px; font-size: 11px; color: var(--text-muted); cursor: pointer; white-space: nowrap; text-transform: uppercase; letter-spacing: 0.5px; }
+.filter-check input { cursor: pointer; accent-color: var(--accent); }
 .toolbar + .back-bar,
 .toolbar + .graph-panel,
 .back-bar + .graph-panel,
@@ -331,6 +333,7 @@ footer { display: none; }
     <label for="subject-filter">Subject</label>
     <select id="subject-filter"><option value="">All</option></select>
   </div>
+  <label class="filter-check"><input type="checkbox" id="hide-isolated"> no isolates</label>
   <span class="result-count" id="result-count"></span>
   <button class="btn" id="graph-hide-btn" onclick="toggleGraphPanel()" title="Hide graph">▲</button>
 </div>
@@ -453,6 +456,12 @@ function getFiltered() {
   }
   if (subj) {
     filtered = filtered.filter(t => t.subject === subj);
+  }
+  if (document.getElementById('hide-isolated').checked) {
+    filtered = filtered.filter(t =>
+      (t.prereqs_resolved && t.prereqs_resolved.length > 0) ||
+      (t.depended_by && t.depended_by.length > 0)
+    );
   }
   return filtered;
 }
@@ -795,6 +804,13 @@ document.getElementById('subject-filter').addEventListener('change', () => {
   saveFilterState();
 });
 
+// Isolated filter
+document.getElementById('hide-isolated').addEventListener('change', () => {
+  expandedSlug = null;
+  render();
+  saveFilterState();
+});
+
 // --- Graph (D3) ---
 
 function initGraph() {
@@ -891,14 +907,14 @@ function initGraph() {
   });
 
   const simulation = d3.forceSimulation(simNodes)
-    .force('link', d3.forceLink(linkData).strength(0.08).distance(80))
-    .force('x', d3.forceX(d => d.ox).strength(0.03))
-    .force('y', d3.forceY(d => d.oy).strength(0.03))
+    .force('link', d3.forceLink(linkData).strength(0.25).distance(50))
+    .force('x', d3.forceX(d => d.ox).strength(0.02))
+    .force('y', d3.forceY(d => d.oy).strength(0.02))
     .force('collide', d3.forceCollide(30))
-    .force('charge', d3.forceManyBody().strength(-50))
+    .force('charge', d3.forceManyBody().strength(-60))
     .stop();
 
-  for (let i = 0; i < 350; i++) simulation.tick();
+  for (let i = 0; i < 400; i++) simulation.tick();
 
   // Update graphNodes — no clamping, let nodes position freely
   simNodes.forEach((sn, i) => {
