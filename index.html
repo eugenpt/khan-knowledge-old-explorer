@@ -1020,6 +1020,18 @@ function initGraph() {
   });
 }
 
+function wrapLines2(text, maxChars) {
+  const words = text.split(' ');
+  const lines = [];
+  let cur = '';
+  words.forEach(w => {
+    if (cur && (cur + ' ' + w).length > maxChars) { lines.push(cur); cur = w; }
+    else cur = cur ? cur + ' ' + w : w;
+  });
+  if (cur) lines.push(cur);
+  return lines;
+}
+
 function resizeNodes(k) {
   // Tiered node sizing — text always visible, two-line at all tiers:
   //   k < 4    → two-line pill (w=60 h=20, 5px font, 2-line, ~10 chars/line)
