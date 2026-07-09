@@ -712,7 +712,7 @@ function saveFilterState() {
   if (sortDir !== 1) params.set('dir', sortDir);
   const qs = params.toString();
   const hash = expandedSlug ? `topic=${expandedSlug}` : '';
-  window.history.replaceState(null, '', qs ? `?${qs}${hash?'#'+hash:''}` : (hash ? `#${hash}` : '/'));
+  window.history.replaceState(null, '', qs ? `?${qs}${hash?'#'+hash:''}` : (hash ? `#${hash}` : window.location.pathname));
 }
 
 function loadFilterState() {
