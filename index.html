@@ -272,9 +272,9 @@ em.highlight {
 .graph-node.highlight-self { opacity: 1 !important; }
 .graph-node.highlight-self .node-rect { fill: #f0883e !important; stroke: #f0883e !important; stroke-width: 1.5 !important; }
 .graph-node.highlight-self .node-text { font-weight: 700; }
-.graph-edge.dim { opacity: 0.06; }
-.graph-edge.highlight-prereq { stroke: #3fb950 !important; opacity: 1 !important; stroke-width: 1.2 !important; }
-.graph-edge.highlight-dep { stroke: #a371f7 !important; opacity: 1 !important; stroke-width: 1.2 !important; }
+.graph-edge.dim { opacity: 0.08; }
+.graph-edge.highlight-prereq { stroke: #3fb950 !important; opacity: 1 !important; stroke-width: 2 !important; }
+.graph-edge.highlight-dep { stroke: #a371f7 !important; opacity: 1 !important; stroke-width: 2 !important; }
 
 
 /* Footer */
@@ -806,17 +806,15 @@ function initGraph() {
   graphNodes.forEach(n => { nodeBySlug[n.slug] = n; });
 
   // --- Force simulation for collision-free layout ---
-  // Store original positions, then repel overlapping nodes while keeping structure
   const simNodes = graphNodes.map(n => ({ ...n, ox: n.x, oy: n.y }));
   const simulation = d3.forceSimulation(simNodes)
-    .force('x', d3.forceX(d => d.ox).strength(0.3))
-    .force('y', d3.forceY(d => d.oy).strength(0.3))
-    .force('collide', d3.forceCollide(9))
-    .force('charge', d3.forceManyBody().strength(-3))
+    .force('x', d3.forceX(d => d.ox).strength(0.15))
+    .force('y', d3.forceY(d => d.oy).strength(0.15))
+    .force('collide', d3.forceCollide(14))
+    .force('charge', d3.forceManyBody().strength(-8))
     .stop();
 
-  // Run synchronously
-  for (let i = 0; i < 120; i++) simulation.tick();
+  for (let i = 0; i < 150; i++) simulation.tick();
 
   // Update graphNodes with adjusted positions, clamped to viewport
   simNodes.forEach((sn, i) => {
@@ -837,7 +835,7 @@ function initGraph() {
     .attr('class', 'graph-edge')
     .attr('x1', d => d.x1).attr('y1', d => d.y1)
     .attr('x2', d => d.x2).attr('y2', d => d.y2)
-    .attr('stroke', '#30363d').attr('stroke-width', 0.6);
+    .attr('stroke', '#4a5568').attr('stroke-width', 1.0);
 
   // Draw nodes as rounded rects with embedded text
   const nodeG = graphG.append('g').attr('class', 'nodes');
@@ -887,7 +885,7 @@ function initGraph() {
   nodeEnter.append('title').text(d => d.name);
 
   // Store wrapped lines for full-name rendering at high zoom
-  graphNodes.forEach(d => { d._lines = wrapLines(d.name, 22); });
+  graphNodes.forEach(d => { d._lines = wrapLines(d.name, 28); });
 
   // D3 zoom with tiered node resizing
   graphZoom = d3.zoom()
@@ -909,35 +907,31 @@ function initGraph() {
 
 function resizeNodes(k) {
   // Tiered node sizing:
-  //   k < 3    → tiny pill (w=28 h=10, 5px font, no text)
-  //   k 3-7    → small pill (w=44 h=14, 6px font, truncated to ~16 chars)
-  //   k 7-14   → medium (w=70 h=16, 7px font, truncated to ~28 chars)
-  //   k > 14   → full (w=100, h auto based on lines, 8px multiline)
+  //   k < 3    → tiny pill (no text)
+  //   k 3-7    → small pill (w=50 h=14, 6px font, ~20 chars)
+  //   k 7-14   → medium (w=80 h=16, 7px font, ~40 chars)
+  //   k > 14   → full (auto-w, 8px multiline, 28 char wrap)
   graphG.select('.nodes').selectAll('.graph-node').each(function(d) {
     const g = d3.select(this);
     const rect = g.select('.node-rect');
     const text = g.select('.node-text');
 
     if (k < 3) {
-      // Tiny pill, no text
       rect.attr('width', 24).attr('height', 9).attr('x', -12).attr('y', -4.5).attr('rx', 3);
       text.attr('font-size', '4px').text('');
     } else if (k < 7) {
-      // Small pill with very short text
-      const txt = d.name.length > 14 ? d.name.slice(0, 12) + '…' : d.name;
-      rect.attr('width', 40).attr('height', 13).attr('x', -20).attr('y', -6.5).attr('rx', 4);
+      const txt = d.name.length > 20 ? d.name.slice(0, 18) + '…' : d.name;
+      rect.attr('width', 50).attr('height', 13).attr('x', -25).attr('y', -6.5).attr('rx', 4);
       text.attr('font-size', '6px').text(txt);
     } else if (k < 14) {
-      // Medium with more text
-      const txt = d.name.length > 26 ? d.name.slice(0, 24) + '…' : d.name;
-      rect.attr('width', 64).attr('height', 15).attr('x', -32).attr('y', -7.5).attr('rx', 4);
+      const txt = d.name.length > 40 ? d.name.slice(0, 38) + '…' : d.name;
+      rect.attr('width', 80).attr('height', 15).attr('x', -40).attr('y', -7.5).attr('rx', 4);
       text.attr('font-size', '7px').text(txt);
     } else {
-      // Full multiline
       const lines = d._lines || [d.name];
       const maxLineLen = Math.max(...lines.map(l => l.length));
-      const w = Math.max(60, Math.min(140, maxLineLen * 7));
-      const h = lines.length * 11 + 6;
+      const w = Math.max(60, Math.min(180, maxLineLen * 7.5));
+      const h = lines.length * 12 + 6;
       rect.attr('width', w).attr('height', h).attr('x', -w/2).attr('y', -h/2).attr('rx', 5);
       text.attr('font-size', '8px').text(null);
       text.selectAll('tspan').remove();
