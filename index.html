@@ -1026,7 +1026,10 @@ function resizeNodes(k) {
       const lines = wrapLines2(d.name, 18);
       const show = lines.slice(0, 2);
       if (lines.length > 2) show[1] = show[1].slice(0, 14) + '…';
-      rect.attr('width', 70).attr('height', 20).attr('x', -35).attr('y', -10).attr('rx', 4);
+      const maxChars = Math.max(...show.map(l => l.length), 6);
+      const w = Math.max(50, maxChars * 5 * 0.75 + 12);
+      const h = show.length * 10 + 4;
+      rect.attr('width', w).attr('height', h).attr('x', -w/2).attr('y', -h/2).attr('rx', 4);
       text.attr('font-size', '5px').text(null);
       text.selectAll('tspan').remove();
       show.forEach((line, i) => {
@@ -1036,7 +1039,10 @@ function resizeNodes(k) {
       const lines = wrapLines2(d.name, 28);
       const show = lines.slice(0, 2);
       if (lines.length > 2) show[1] = show[1].slice(0, 24) + '…';
-      rect.attr('width', 120).attr('height', 24).attr('x', -60).attr('y', -12).attr('rx', 4);
+      const maxChars = Math.max(...show.map(l => l.length), 8);
+      const w = Math.max(70, maxChars * 7 * 0.7 + 16);
+      const h = show.length * 12 + 6;
+      rect.attr('width', w).attr('height', h).attr('x', -w/2).attr('y', -h/2).attr('rx', 4);
       text.attr('font-size', '7px').text(null);
       text.selectAll('tspan').remove();
       show.forEach((line, i) => {
