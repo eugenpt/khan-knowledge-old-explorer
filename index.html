@@ -891,14 +891,14 @@ function initGraph() {
   });
 
   const simulation = d3.forceSimulation(simNodes)
-    .force('link', d3.forceLink(linkData).strength(0.1).distance(60))
-    .force('x', d3.forceX(d => d.ox).strength(0.04))
-    .force('y', d3.forceY(d => d.oy).strength(0.04))
-    .force('collide', d3.forceCollide(24))
-    .force('charge', d3.forceManyBody().strength(-35))
+    .force('link', d3.forceLink(linkData).strength(0.08).distance(80))
+    .force('x', d3.forceX(d => d.ox).strength(0.03))
+    .force('y', d3.forceY(d => d.oy).strength(0.03))
+    .force('collide', d3.forceCollide(30))
+    .force('charge', d3.forceManyBody().strength(-50))
     .stop();
 
-  for (let i = 0; i < 300; i++) simulation.tick();
+  for (let i = 0; i < 350; i++) simulation.tick();
 
   // Update graphNodes — no clamping, let nodes position freely
   simNodes.forEach((sn, i) => {
@@ -965,8 +965,8 @@ function initGraph() {
     .attr('pointer-events', 'none')
     .text(d => d.name.length > 18 ? d.name.slice(0, 16) + '…' : d.name);
 
-  // Hover tooltip
-  nodeEnter.append('title').text(d => d.name);
+  // Hover tooltip with subject
+  nodeEnter.append('title').text(d => `${d.name}\nSubject: ${d.subject} (#${d.code})`);
 
   // Store wrapped lines for full-name rendering at high zoom
   graphNodes.forEach(d => { d._lines = wrapLines(d.name, 28); });
@@ -974,7 +974,7 @@ function initGraph() {
   // D3 zoom with tiered node resizing
   let initTransform;
   graphZoom = d3.zoom()
-    .scaleExtent([0.15, 20])
+    .scaleExtent([0.08, 30])
     .on('zoom', (event) => {
       graphG.attr('transform', event.transform);
       resizeNodes(event.transform.k);
@@ -997,9 +997,9 @@ function initGraph() {
 }
 
 function resizeNodes(k) {
-  // Tiered node sizing — text always visible:
-  //   k < 4    → small pill (w=55 h=12, 5px font, ~12 chars)
-  //   k 4-10   → medium (w=90 h=15, 7px font, ~30 chars)
+  // Tiered node sizing — text always visible, two-line at all tiers:
+  //   k < 4    → two-line pill (w=60 h=20, 5px font, 2-line, ~10 chars/line)
+  //   k 4-10   → medium (w=100 h=22, 7px font, 2-line, ~20 chars/line)
   //   k > 10   → full (auto-w, 8px multiline, 28 char wrap)
   graphG.select('.nodes').selectAll('.graph-node').each(function(d) {
     const g = d3.select(this);
@@ -1007,18 +1007,30 @@ function resizeNodes(k) {
     const text = g.select('.node-text');
 
     if (k < 4) {
-      const txt = d.name.length > 12 ? d.name.slice(0, 10) + '…' : d.name;
-      rect.attr('width', 55).attr('height', 12).attr('x', -27.5).attr('y', -6).attr('rx', 3);
-      text.attr('font-size', '5px').text(txt);
+      const lines = wrapLines2(d.name, 14);
+      const show = lines.slice(0, 2);
+      if (lines.length > 2) show[1] = show[1].slice(0, 10) + '…';
+      rect.attr('width', 60).attr('height', 18).attr('x', -30).attr('y', -9).attr('rx', 4);
+      text.attr('font-size', '5px').text(null);
+      text.selectAll('tspan').remove();
+      show.forEach((line, i) => {
+        text.append('tspan').attr('x', 0).attr('dy', i === 0 ? '-0.1em' : '1.1em').text(line);
+      });
     } else if (k < 10) {
-      const txt = d.name.length > 30 ? d.name.slice(0, 28) + '…' : d.name;
-      rect.attr('width', 90).attr('height', 15).attr('x', -45).attr('y', -7.5).attr('rx', 4);
-      text.attr('font-size', '7px').text(txt);
+      const lines = wrapLines2(d.name, 22);
+      const show = lines.slice(0, 2);
+      if (lines.length > 2) show[1] = show[1].slice(0, 18) + '…';
+      rect.attr('width', 100).attr('height', 22).attr('x', -50).attr('y', -11).attr('rx', 4);
+      text.attr('font-size', '7px').text(null);
+      text.selectAll('tspan').remove();
+      show.forEach((line, i) => {
+        text.append('tspan').attr('x', 0).attr('dy', i === 0 ? '-0.1em' : '1.1em').text(line);
+      });
     } else {
       const lines = d._lines || [d.name];
       const maxLineLen = Math.max(...lines.map(l => l.length));
-      const w = Math.max(60, Math.min(180, maxLineLen * 7.5));
-      const h = lines.length * 12 + 6;
+      const w = Math.max(60, Math.min(200, maxLineLen * 8));
+      const h = lines.length * 13 + 8;
       rect.attr('width', w).attr('height', h).attr('x', -w/2).attr('y', -h/2).attr('rx', 5);
       text.attr('font-size', '8px').text(null);
       text.selectAll('tspan').remove();
