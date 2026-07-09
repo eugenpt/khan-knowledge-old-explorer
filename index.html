@@ -328,16 +328,18 @@ footer { display: none; }
 <table class="header-table" id="header-table">
   <colgroup>
     <col style="width: 50px">
+    <col style="width: 160px">
+    <col style="width: 100px">
+    <col style="width: 50px">
+    <col style="width: 200px">
     <col style="width: 170px">
-    <col style="width: 110px">
-    <col style="width: 220px">
-    <col style="width: 180px">
   </colgroup>
   <thead id="thead">
     <tr>
       <th data-col="code">#<span class="sort-arrow">▼</span></th>
       <th data-col="name">Topic<span class="sort-arrow">▼</span></th>
       <th data-col="subject">Subject<span class="sort-arrow">▼</span></th>
+      <th data-col="deg">Deg<span class="sort-arrow">▼</span></th>
       <th data-col="prereqs">Prerequisites<span class="sort-arrow">▼</span></th>
       <th data-col="deps">Depended By<span class="sort-arrow">▼</span></th>
     </tr>
@@ -348,10 +350,11 @@ footer { display: none; }
   <table class="body-table" id="body-table">
     <colgroup>
       <col style="width: 50px">
+      <col style="width: 160px">
+      <col style="width: 100px">
+      <col style="width: 50px">
+      <col style="width: 200px">
       <col style="width: 170px">
-      <col style="width: 110px">
-      <col style="width: 220px">
-      <col style="width: 180px">
     </colgroup>
     <tbody id="tbody"></tbody>
   </table>
@@ -448,8 +451,10 @@ function sortTopics(list) {
     switch (sortCol) {
       case 'code': va = a.code; vb = b.code; break;
       case 'name': va = a.name.toLowerCase(); vb = b.name.toLowerCase(); break;
+      case 'subject': va = (a.subject||'').toLowerCase(); vb = (b.subject||'').toLowerCase(); break;
       case 'prereqs': va = a.prereqs_resolved ? a.prereqs_resolved.length : -1; vb = b.prereqs_resolved ? b.prereqs_resolved.length : -1; break;
       case 'deps': va = a.dep_count; vb = b.dep_count; break;
+      case 'deg': va = (a.prereqs_resolved?.length||0)+a.dep_count; vb = (b.prereqs_resolved?.length||0)+b.dep_count; break;
       case 'pos': va = a.h !== null ? a.h : 999; vb = b.h !== null ? b.h : 999; break;
       default: return 0;
     }
@@ -547,13 +552,14 @@ function render() {
         ${hl(t.name, q)}
       </td>
       <td><span class="badge badge-subject">${esc(t.subject||'—')}</span></td>
+      <td class="col-code">${(t.prereqs_resolved?.length||0)+t.dep_count}</td>
       <td class="col-list">${prereqHtml}</td>
       <td class="col-list">${depHtml}</td>
     </tr>`;
 
     // Detail row
     html += `<tr class="row-detail${isExpanded?' open':''}" data-slug="${esc(t.slug)}">
-      <td colspan="5">
+      <td colspan="6">
         <div class="detail-inner">
           <div class="detail-section">
             <h4>Topic Info</h4>
