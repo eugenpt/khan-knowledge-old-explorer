@@ -80,6 +80,14 @@ header .stats { font-size: 12px; color: var(--text-muted); }
   cursor: pointer; white-space: nowrap;
 }
 .toolbar .btn:hover { border-color: var(--accent); color: var(--accent); }
+.filter-group { display: flex; align-items: center; gap: 6px; }
+.filter-group label { color: var(--text-muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; white-space: nowrap; }
+.filter-group select {
+  padding: 6px 10px; background: var(--bg); border: 1px solid var(--border);
+  border-radius: var(--radius-sm); color: var(--text); font-size: 12px;
+  outline: none; cursor: pointer; max-width: 160px;
+}
+.filter-group select:focus { border-color: var(--accent); }
 .toolbar + .back-bar,
 .toolbar + .graph-panel,
 .back-bar + .graph-panel,
@@ -187,6 +195,7 @@ td { padding: 10px 16px; border-bottom: 1px solid var(--border); vertical-align:
 .badge-deps:hover { background: rgba(88,166,255,0.25); text-decoration: underline; }
 .badge-dep-count { background: rgba(163,113,247,0.12); color: var(--purple); }
 .badge-unknown { background: rgba(248,81,73,0.12); color: var(--red); }
+.badge-subject { background: rgba(163,113,247,0.12); color: var(--purple); }
 
 .prereq-list { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
 .prereq-list .sep { color: var(--text-muted); font-size: 10px; }
@@ -318,6 +327,10 @@ footer { display: none; }
     <span class="search-icon">⌕</span>
     <input type="text" id="search" placeholder="Search topics…" autocomplete="off" spellcheck="false">
   </div>
+  <div class="filter-group">
+    <label for="subject-filter">Subject</label>
+    <select id="subject-filter"><option value="">All</option></select>
+  </div>
   <span class="result-count" id="result-count"></span>
   <button class="btn" id="graph-hide-btn" onclick="toggleGraphPanel()" title="Hide graph">▲</button>
 </div>
@@ -337,14 +350,16 @@ footer { display: none; }
 <table class="header-table" id="header-table">
   <colgroup>
     <col style="width: 50px">
+    <col style="width: 170px">
+    <col style="width: 110px">
+    <col style="width: 220px">
     <col style="width: 180px">
-    <col style="width: 250px">
-    <col style="width: 200px">
   </colgroup>
   <thead id="thead">
     <tr>
       <th data-col="code">#<span class="sort-arrow">▼</span></th>
       <th data-col="name">Topic<span class="sort-arrow">▼</span></th>
+      <th data-col="subject">Subject<span class="sort-arrow">▼</span></th>
       <th data-col="prereqs">Prerequisites<span class="sort-arrow">▼</span></th>
       <th data-col="deps">Depended By<span class="sort-arrow">▼</span></th>
     </tr>
@@ -355,9 +370,10 @@ footer { display: none; }
   <table class="body-table" id="body-table">
     <colgroup>
       <col style="width: 50px">
+      <col style="width: 170px">
+      <col style="width: 110px">
+      <col style="width: 220px">
       <col style="width: 180px">
-      <col style="width: 250px">
-      <col style="width: 200px">
     </colgroup>
     <tbody id="tbody"></tbody>
   </table>
@@ -391,9 +407,20 @@ async function init() {
   });
   document.getElementById('stats').textContent =
     `${topics.length} topics · ${topics.filter(t=>t.prereqs_resolved&&t.prereqs_resolved.length===0).length} roots · ${topics.filter(t=>t.prereqs_resolved!==null&&t.prereqs_resolved.length>0).length} with dependencies`;
+  populateSubjectFilter();
   loadFilterState();
   render();
   initGraph();
+}
+
+function populateSubjectFilter() {
+  const subjects = [...new Set(topics.map(t => t.subject).filter(Boolean))].sort();
+  const sel = document.getElementById('subject-filter');
+  subjects.forEach(s => {
+    const opt = document.createElement('option');
+    opt.value = s; opt.textContent = s;
+    sel.appendChild(opt);
+  });
 }
 
 // --- Sort ---
@@ -416,12 +443,16 @@ document.getElementById('thead').addEventListener('click', e => {
 // --- Filtering ---
 function getFiltered() {
   const q = document.getElementById('search').value.toLowerCase().trim();
+  const subj = document.getElementById('subject-filter').value;
   let filtered = [...topics];
   if (q) {
     filtered = filtered.filter(t =>
       t.name.toLowerCase().includes(q) ||
       t.slug.toLowerCase().includes(q)
     );
+  }
+  if (subj) {
+    filtered = filtered.filter(t => t.subject === subj);
   }
   return filtered;
 }
@@ -531,13 +562,14 @@ function render() {
       <td class="col-name">
         ${hl(t.name, q)}
       </td>
+      <td><span class="badge badge-subject">${esc(t.subject||'—')}</span></td>
       <td class="col-list">${prereqHtml}</td>
       <td class="col-list">${depHtml}</td>
     </tr>`;
 
     // Detail row
     html += `<tr class="row-detail${isExpanded?' open':''}" data-slug="${esc(t.slug)}">
-      <td colspan="4">
+      <td colspan="5">
         <div class="detail-inner">
           <div class="detail-section">
             <h4>Topic Info</h4>
@@ -756,6 +788,13 @@ document.getElementById('search').addEventListener('input', () => {
   }, 150);
 });
 
+// Subject filter
+document.getElementById('subject-filter').addEventListener('change', () => {
+  expandedSlug = null;
+  render();
+  saveFilterState();
+});
+
 // --- Graph (D3) ---
 
 function initGraph() {
@@ -812,13 +851,23 @@ function initGraph() {
   });
 
   // Node data with prereq/dep slugs for highlighting
+  const SUBJECT_COLORS = {
+    'Math': '#58a6ff', 'Computing': '#3fb950', 'English / Language Arts': '#d2991d',
+    'Science': '#f0883e', 'History / Social Studies': '#f85149', 'Arts': '#a371f7',
+    'Test Prep (SAT)': '#79c0ff', 'Quiz (Math)': '#56d364', 'Quiz (Other)': '#e3b341',
+    'Quiz (Humanities)': '#f78166', 'Quiz (Science)': '#ff7b72', 'Skill Check': '#d2a8ff',
+    'Diagnostic': '#8b949e', 'Translated (other)': '#6e7681', 'Content Check': '#c9d1d9'
+  };
+  const defColor = '#8b949e';
+  function subjColor(s) { return SUBJECT_COLORS[s] || defColor; }
+
   graphNodes = positioned.map(t => {
     const prereqSlugs = t.prereqs_resolved ? t.prereqs_resolved.filter(p => p.code !== null).map(p => p.slug) : [];
     const depSlugs = t.depended_by ? t.depended_by.map(d => d.slug) : [];
     return {
       h: t.h, v: t.v,
       x: xScale(t.h), y: yScale(t.v),
-      slug: t.slug, name: t.name, code: t.code,
+      slug: t.slug, name: t.name, code: t.code, subject: t.subject || 'Other',
       isRoot: t.prereqs_resolved && t.prereqs_resolved.length === 0,
       prereqSlugs, depSlugs
     };
@@ -903,7 +952,7 @@ function initGraph() {
     .attr('x', -20).attr('y', -7)
     .attr('width', 40).attr('height', 14)
     .attr('rx', 4).attr('ry', 4)
-    .attr('fill', d => d.isRoot ? '#3fb950' : '#58a6ff')
+    .attr('fill', d => subjColor(d.subject))
     .attr('stroke', 'none').attr('stroke-width', 0.5);
 
   // Text inside rect
