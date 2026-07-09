@@ -972,8 +972,9 @@ function initGraph() {
   graphNodes.forEach(d => { d._lines = wrapLines(d.name, 28); });
 
   // D3 zoom with tiered node resizing
+  let initTransform;
   graphZoom = d3.zoom()
-    .scaleExtent([0.4, 20])
+    .scaleExtent([0.15, 20])
     .on('zoom', (event) => {
       graphG.attr('transform', event.transform);
       resizeNodes(event.transform.k);
@@ -986,7 +987,13 @@ function initGraph() {
   const scale = Math.min(W / bbox.width, H / bbox.height, 1) * 0.85;
   const tx = (W - bbox.width * scale) / 2 - bbox.x * scale;
   const ty = (H - bbox.height * scale) / 2 - bbox.y * scale;
-  graphSvg.call(graphZoom.transform, d3.zoomIdentity.translate(tx, ty).scale(scale));
+  initTransform = d3.zoomIdentity.translate(tx, ty).scale(scale);
+  graphSvg.call(graphZoom.transform, initTransform);
+
+  // Double-click to reset zoom
+  graphSvg.on('dblclick.zoom', () => {
+    graphSvg.transition().duration(300).call(graphZoom.transform, initTransform);
+  });
 }
 
 function resizeNodes(k) {
