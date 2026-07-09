@@ -3,6 +3,8 @@ graph-data.json
 classify.py
 classify2.py
 merge_topics.py
+*.json
+!data/topics.json
 data/graph/
 data/analysis/
 data/raw/
