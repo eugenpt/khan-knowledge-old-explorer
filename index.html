@@ -985,7 +985,7 @@ function initGraph() {
   nodeEnter.append('title').text(d => `${d.name}\nSubject: ${d.subject} (#${d.code})`);
 
   // Store wrapped lines for full-name rendering at high zoom
-  graphNodes.forEach(d => { d._lines = wrapLines(d.name, 28); });
+  graphNodes.forEach(d => { d._lines = wrapLines(d.name, 34); });
 
   // D3 zoom with tiered node resizing
   let initTransform;
@@ -1023,20 +1023,20 @@ function resizeNodes(k) {
     const text = g.select('.node-text');
 
     if (k < 4) {
-      const lines = wrapLines2(d.name, 14);
+      const lines = wrapLines2(d.name, 18);
       const show = lines.slice(0, 2);
-      if (lines.length > 2) show[1] = show[1].slice(0, 10) + '…';
-      rect.attr('width', 60).attr('height', 18).attr('x', -30).attr('y', -9).attr('rx', 4);
+      if (lines.length > 2) show[1] = show[1].slice(0, 14) + '…';
+      rect.attr('width', 70).attr('height', 20).attr('x', -35).attr('y', -10).attr('rx', 4);
       text.attr('font-size', '5px').text(null);
       text.selectAll('tspan').remove();
       show.forEach((line, i) => {
         text.append('tspan').attr('x', 0).attr('dy', i === 0 ? '-0.1em' : '1.1em').text(line);
       });
     } else if (k < 10) {
-      const lines = wrapLines2(d.name, 22);
+      const lines = wrapLines2(d.name, 28);
       const show = lines.slice(0, 2);
-      if (lines.length > 2) show[1] = show[1].slice(0, 18) + '…';
-      rect.attr('width', 100).attr('height', 22).attr('x', -50).attr('y', -11).attr('rx', 4);
+      if (lines.length > 2) show[1] = show[1].slice(0, 24) + '…';
+      rect.attr('width', 120).attr('height', 24).attr('x', -60).attr('y', -12).attr('rx', 4);
       text.attr('font-size', '7px').text(null);
       text.selectAll('tspan').remove();
       show.forEach((line, i) => {
