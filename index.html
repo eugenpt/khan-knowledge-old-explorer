@@ -308,7 +308,7 @@ footer { display: none; }
     <label for="subject-filter">Subject</label>
     <select id="subject-filter"><option value="">All</option></select>
   </div>
-  <label class="filter-check"><input type="checkbox" id="hide-isolated"> no isolates</label>
+  <label class="filter-check"><input type="checkbox" id="hide-isolated" checked> no isolates</label>
   <span class="result-count" id="result-count"></span>
   <button class="btn" id="graph-hide-btn" onclick="toggleGraphPanel()" title="Hide graph">▲</button>
 </div>
@@ -893,16 +893,16 @@ function initGraph() {
   cy.layout({
     name: 'cose',
     animate: false,
-    nodeOverlap: 30,
-    nodeRepulsion: 20000,
-    idealEdgeLength: 80,
-    edgeElasticity: 0.3,
-    gravity: 0.2,
-    numIter: 300,
-    initialTemp: 200,
-    coolingFactor: 0.95,
+    nodeOverlap: 60,
+    nodeRepulsion: 80000,
+    idealEdgeLength: 120,
+    edgeElasticity: 0.2,
+    gravity: 0.05,
+    numIter: 500,
+    initialTemp: 300,
+    coolingFactor: 0.97,
     positions: positions,
-    fit: true, padding: 30
+    fit: true, padding: 40
   }).run();
 
   // Events
