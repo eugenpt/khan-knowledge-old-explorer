@@ -74,6 +74,12 @@ header .stats { font-size: 12px; color: var(--text-muted); }
 .search-wrap input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-glow); }
 .search-wrap input::placeholder { color: var(--text-muted); }
 .toolbar .result-count { font-size: 12px; color: var(--text-muted); white-space: nowrap; }
+.toolbar .btn {
+  padding: 4px 10px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-sm); color: var(--text-muted); font-size: 12px;
+  cursor: pointer; white-space: nowrap;
+}
+.toolbar .btn:hover { border-color: var(--accent); color: var(--accent); }
 .toolbar + .back-bar,
 .toolbar + .graph-panel,
 .back-bar + .graph-panel,
@@ -286,14 +292,18 @@ em.highlight {
 
 
 /* Footer */
-footer {
-  text-align: center;
-  padding: 20px;
-  font-size: 11px;
-  color: var(--text-muted);
-  border-top: 1px solid var(--border);
-  flex-shrink: 0;
+footer { display: none; }
+
+/* Resize handle */
+.resize-handle {
+  height: 5px; background: var(--border); cursor: ns-resize;
+  flex-shrink: 0; transition: background 0.15s;
 }
+.resize-handle:hover { background: var(--accent); }
+.graph-panel.collapsed { height: 0 !important; overflow: hidden; }
+.graph-panel.collapsed svg { display: none; }
+.graph-panel.collapsed + .resize-handle { display: none; }
+
 </style>
 </head>
 <body>
@@ -309,6 +319,7 @@ footer {
     <input type="text" id="search" placeholder="Search topics…" autocomplete="off" spellcheck="false">
   </div>
   <span class="result-count" id="result-count"></span>
+  <button class="btn" id="graph-hide-btn" onclick="toggleGraphPanel()" title="Hide graph">▲</button>
 </div>
 
 <div class="back-bar" id="back-bar">
@@ -319,6 +330,8 @@ footer {
   <svg id="graph-svg"></svg>
   <div class="graph-hint">drag to pan · scroll to zoom · click to navigate</div>
 </div>
+
+<div class="resize-handle" id="resize-handle"></div>
 
 <div class="table-outer">
 <table class="header-table" id="header-table">
@@ -356,9 +369,7 @@ footer {
   Try a different search term
 </div>
 
-<footer>
-  Data from Khan Academy knowledge map &middot; Built with Hermes Agent
-</footer>
+<footer style="display:none"></footer>
 
 <button class="up-btn" id="up-btn" title="Scroll to top" onclick="document.getElementById('body-wrap').scrollTo({top:0,behavior:'smooth'})">↑</button>
 
@@ -816,16 +827,28 @@ function initGraph() {
   const nodeBySlug = {};
   graphNodes.forEach(n => { nodeBySlug[n.slug] = n; });
 
-  // --- Force simulation for collision-free layout ---
+  // --- Force simulation with link forces ---
   const simNodes = graphNodes.map(n => ({ ...n, ox: n.x, oy: n.y }));
+  const slugToIdx = {};
+  simNodes.forEach((n, i) => { slugToIdx[n.slug] = i; });
+
+  // Build link data using node indices
+  const linkData = [];
+  edgeData.forEach(e => {
+    const si = slugToIdx[e.fromSlug];
+    const ti = slugToIdx[e.toSlug];
+    if (si !== undefined && ti !== undefined) linkData.push({ source: si, target: ti });
+  });
+
   const simulation = d3.forceSimulation(simNodes)
-    .force('x', d3.forceX(d => d.ox).strength(0.08))
-    .force('y', d3.forceY(d => d.oy).strength(0.08))
-    .force('collide', d3.forceCollide(20))
-    .force('charge', d3.forceManyBody().strength(-15))
+    .force('link', d3.forceLink(linkData).strength(0.15).distance(40))
+    .force('x', d3.forceX(d => d.ox).strength(0.06))
+    .force('y', d3.forceY(d => d.oy).strength(0.06))
+    .force('collide', d3.forceCollide(16))
+    .force('charge', d3.forceManyBody().strength(-20))
     .stop();
 
-  for (let i = 0; i < 200; i++) simulation.tick();
+  for (let i = 0; i < 250; i++) simulation.tick();
 
   // Update graphNodes — no clamping, let nodes position freely
   simNodes.forEach((sn, i) => {
@@ -1029,6 +1052,47 @@ function renderGraph() {
     upBtn.classList.toggle('show', bodyWrap.scrollTop > 400);
   });
 })();
+
+// --- Resize handle & graph toggle ---
+(function setupResize() {
+  const panel = document.getElementById('graph-panel');
+  const handle = document.getElementById('resize-handle');
+  const btn = document.getElementById('graph-hide-btn');
+  let dragging = false, startY, startH;
+
+  panel.style.height = '380px';
+
+  handle.addEventListener('mousedown', e => {
+    dragging = true; startY = e.clientY;
+    startH = panel.offsetHeight;
+    document.body.style.cursor = 'ns-resize';
+    document.body.style.userSelect = 'none';
+    e.preventDefault();
+  });
+
+  window.addEventListener('mousemove', e => {
+    if (!dragging) return;
+    const newH = Math.max(60, startH + (e.clientY - startY));
+    panel.style.height = newH + 'px';
+    panel.classList.remove('collapsed');
+    btn.textContent = '▲';
+  });
+
+  window.addEventListener('mouseup', () => {
+    if (!dragging) return;
+    dragging = false;
+    document.body.style.cursor = '';
+    document.body.style.userSelect = '';
+  });
+})();
+
+function toggleGraphPanel() {
+  const panel = document.getElementById('graph-panel');
+  const btn = document.getElementById('graph-hide-btn');
+  const isCollapsed = panel.classList.toggle('collapsed');
+  btn.textContent = isCollapsed ? '▼' : '▲';
+  btn.title = isCollapsed ? 'Show graph' : 'Hide graph';
+}
 
 // --- Init ---
 init();

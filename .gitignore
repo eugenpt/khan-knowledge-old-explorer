@@ -1,4 +1,5 @@
 serve.py
+graph-data.json
 data/graph/
 data/analysis/
 data/raw/
