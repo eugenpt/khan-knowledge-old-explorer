@@ -227,22 +227,23 @@ em.highlight {
   color: var(--text-muted);
   pointer-events: none;
 }
-.graph-node-label {
-  fill: var(--text);
-  font-size: 8px;
-  pointer-events: none;
-  text-anchor: middle;
-  paint-order: stroke;
-  stroke: var(--bg);
-  stroke-width: 2px;
-  stroke-linejoin: round;
+.graph-node .node-rect {
+  transition: width 0.08s, height 0.08s, x 0.08s, y 0.08s, fill 0.15s;
 }
-.graph-node-label.dim { opacity: 0.15; }
-.graph-node.dim { opacity: 0.15; }
-.graph-node.highlight-prereq { fill: #3fb950 !important; opacity: 1 !important; }
-.graph-node.highlight-dep { fill: #a371f7 !important; opacity: 1 !important; }
-.graph-node.highlight-self { fill: #f0883e !important; opacity: 1 !important; stroke: #f0883e !important; }
-.graph-edge.dim { opacity: 0.08; }
+.graph-node .node-text {
+  transition: font-size 0.08s;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+.graph-node.dim { opacity: 0.12; }
+.graph-node.dim .node-rect { opacity: 0.3; }
+.graph-node.highlight-prereq { opacity: 1 !important; }
+.graph-node.highlight-prereq .node-rect { fill: #3fb950 !important; }
+.graph-node.highlight-dep { opacity: 1 !important; }
+.graph-node.highlight-dep .node-rect { fill: #a371f7 !important; }
+.graph-node.highlight-self { opacity: 1 !important; }
+.graph-node.highlight-self .node-rect { fill: #f0883e !important; stroke: #f0883e !important; stroke-width: 1.5 !important; }
+.graph-node.highlight-self .node-text { font-weight: 700; }
+.graph-edge.dim { opacity: 0.06; }
 .graph-edge.highlight-prereq { stroke: #3fb950 !important; opacity: 1 !important; stroke-width: 1.2 !important; }
 .graph-edge.highlight-dep { stroke: #a371f7 !important; opacity: 1 !important; stroke-width: 1.2 !important; }
 
@@ -778,23 +779,10 @@ function initGraph() {
     .attr('x2', d => d.x2).attr('y2', d => d.y2)
     .attr('stroke', '#30363d').attr('stroke-width', 0.6);
 
-  // Draw nodes with hover titles + highlight events
+  // Draw nodes as rounded rects with embedded text
   const nodeG = graphG.append('g').attr('class', 'nodes');
-  nodeG.selectAll('circle').data(graphNodes).join('circle')
-    .attr('class', 'graph-node')
-    .attr('cx', d => d.x).attr('cy', d => d.y)
-    .attr('r', d => d.isRoot ? 3 : 2.5)
-    .attr('fill', d => d.isRoot ? '#3fb950' : '#58a6ff')
-    .attr('stroke', 'none').attr('stroke-width', 1)
-    .attr('data-slug', d => d.slug)
-    .attr('style', 'cursor:pointer')
-    .on('click', (e, d) => { e.stopPropagation(); navigateToTopic(d.slug); })
-    .on('mouseenter', (e, d) => { hoveredSlug = d.slug; applyHighlights(); })
-    .on('mouseleave', () => { hoveredSlug = null; applyHighlights(); })
-    .append('title')
-    .text(d => d.name);
 
-  // Helper: wrap text into lines of maxChars
+  // Helper: wrap and measure text
   function wrapLines(text, maxChars) {
     const words = text.split(' ');
     const lines = [];
@@ -807,25 +795,46 @@ function initGraph() {
     return lines;
   }
 
-  // Labels group
-  const labelG = graphG.append('g').attr('class', 'labels');
-  labelG.selectAll('text').data(graphNodes).join('text')
-    .attr('x', d => d.x)
-    .attr('y', d => d.y + 8)
-    .attr('class', 'graph-node-label')
-    .attr('text-anchor', 'middle')
-    .attr('opacity', 0)
-    .each(function(d) {
-      // Store full name data on the element
-      d3.select(this).datum(Object.assign({}, d, { _lines: wrapLines(d.name, 22) }));
-    });
+  const nodeEnter = nodeG.selectAll('g.graph-node').data(graphNodes).join('g')
+    .attr('class', 'graph-node')
+    .attr('data-slug', d => d.slug)
+    .attr('transform', d => `translate(${d.x},${d.y})`)
+    .attr('style', 'cursor:pointer')
+    .on('click', (e, d) => { e.stopPropagation(); navigateToTopic(d.slug); })
+    .on('mouseenter', (e, d) => { hoveredSlug = d.slug; applyHighlights(); })
+    .on('mouseleave', () => { hoveredSlug = null; applyHighlights(); });
 
-  // D3 zoom with tiered labels
+  // Rounded rect
+  nodeEnter.append('rect')
+    .attr('class', 'node-rect')
+    .attr('x', -20).attr('y', -7)
+    .attr('width', 40).attr('height', 14)
+    .attr('rx', 4).attr('ry', 4)
+    .attr('fill', d => d.isRoot ? '#3fb950' : '#58a6ff')
+    .attr('stroke', 'none').attr('stroke-width', 0.5);
+
+  // Text inside rect
+  nodeEnter.append('text')
+    .attr('class', 'node-text')
+    .attr('text-anchor', 'middle')
+    .attr('dy', '0.35em')
+    .attr('font-size', '6px')
+    .attr('fill', '#fff')
+    .attr('pointer-events', 'none')
+    .text(d => d.name.length > 18 ? d.name.slice(0, 16) + '…' : d.name);
+
+  // Hover tooltip
+  nodeEnter.append('title').text(d => d.name);
+
+  // Store wrapped lines for full-name rendering at high zoom
+  graphNodes.forEach(d => { d._lines = wrapLines(d.name, 22); });
+
+  // D3 zoom with tiered node resizing
   graphZoom = d3.zoom()
     .scaleExtent([0.4, 20])
     .on('zoom', (event) => {
       graphG.attr('transform', event.transform);
-      updateLabels(event.transform.k);
+      resizeNodes(event.transform.k);
     });
 
   graphSvg.call(graphZoom);
@@ -838,52 +847,45 @@ function initGraph() {
   graphSvg.call(graphZoom.transform, d3.zoomIdentity.translate(tx, ty).scale(scale));
 }
 
-function updateLabels(k) {
-  // Tiered labels:
-  //   k < 2.5  → hidden
-  //   k 2.5-5  → first 2-3 words, truncated
-  //   k 5-10   → first 5-6 words
-  //   k > 10   → full name, multiline (22 char wrap)
-  graphG.select('.labels').selectAll('text').each(function(d) {
-    const el = d3.select(this);
-    if (k < 2.5) {
-      el.attr('opacity', 0);
-      return;
-    }
-    el.attr('opacity', 1);
-    const fullName = d.name;
+function resizeNodes(k) {
+  // Tiered node sizing:
+  //   k < 3    → tiny pill (w=28 h=10, 5px font, no text)
+  //   k 3-7    → small pill (w=44 h=14, 6px font, truncated to ~16 chars)
+  //   k 7-14   → medium (w=70 h=16, 7px font, truncated to ~28 chars)
+  //   k > 14   → full (w=100, h auto based on lines, 8px multiline)
+  graphG.select('.nodes').selectAll('.graph-node').each(function(d) {
+    const g = d3.select(this);
+    const rect = g.select('.node-rect');
+    const text = g.select('.node-text');
 
-    if (k < 5) {
-      const words = fullName.split(' ');
-      const display = words.slice(0, Math.min(3, words.length)).join(' ');
-      el.selectAll('tspan').remove();
-      el.text(words.length > 3 ? display + '…' : display).attr('dy', null);
-    } else if (k < 10) {
-      const words = fullName.split(' ');
-      const display = words.slice(0, Math.min(6, words.length)).join(' ');
-      el.selectAll('tspan').remove();
-      el.text(words.length > 6 ? display + '…' : display).attr('dy', null);
+    if (k < 3) {
+      // Tiny pill, no text
+      rect.attr('width', 24).attr('height', 9).attr('x', -12).attr('y', -4.5).attr('rx', 3);
+      text.attr('font-size', '4px').text('');
+    } else if (k < 7) {
+      // Small pill with very short text
+      const txt = d.name.length > 14 ? d.name.slice(0, 12) + '…' : d.name;
+      rect.attr('width', 40).attr('height', 13).attr('x', -20).attr('y', -6.5).attr('rx', 4);
+      text.attr('font-size', '6px').text(txt);
+    } else if (k < 14) {
+      // Medium with more text
+      const txt = d.name.length > 26 ? d.name.slice(0, 24) + '…' : d.name;
+      rect.attr('width', 64).attr('height', 15).attr('x', -32).attr('y', -7.5).attr('rx', 4);
+      text.attr('font-size', '7px').text(txt);
     } else {
-      const lines = d._lines || wrapLines2(fullName, 22);
-      el.selectAll('tspan').remove();
-      el.text(null);
+      // Full multiline
+      const lines = d._lines || [d.name];
+      const maxLineLen = Math.max(...lines.map(l => l.length));
+      const w = Math.max(60, Math.min(140, maxLineLen * 7));
+      const h = lines.length * 11 + 6;
+      rect.attr('width', w).attr('height', h).attr('x', -w/2).attr('y', -h/2).attr('rx', 5);
+      text.attr('font-size', '8px').text(null);
+      text.selectAll('tspan').remove();
       lines.forEach((line, i) => {
-        el.append('tspan').attr('x', d.x).attr('dy', i === 0 ? 0 : '1.2em').text(line);
+        text.append('tspan').attr('x', 0).attr('dy', i === 0 ? '-0.1em' : '1.1em').text(line);
       });
     }
   });
-}
-
-function wrapLines2(text, maxChars) {
-  const words = text.split(' ');
-  const lines = [];
-  let cur = '';
-  words.forEach(w => {
-    if (cur && (cur + ' ' + w).length > maxChars) { lines.push(cur); cur = w; }
-    else cur = cur ? cur + ' ' + w : w;
-  });
-  if (cur) lines.push(cur);
-  return lines;
 }
 
 // --- Graph state ---
@@ -920,17 +922,11 @@ function applyHighlights() {
         if (d.slug === activeSlug) cls += ' highlight-self';
         else if (prereqSet.has(d.slug)) cls += ' highlight-prereq';
         else if (depSet.has(d.slug)) cls += ' highlight-dep';
-        else if (q && !filteredSlugs.has(d.slug)) cls += ' dim';
         else cls += ' dim';
       } else if (q && !filteredSlugs.has(d.slug)) {
         cls += ' dim';
       }
       return cls;
-    })
-    .attr('r', d => {
-      if (d.slug === activeSlug) return 7;
-      if (q && !filteredSlugs.has(d.slug) && !activeSlug) return 1.5;
-      return d.isRoot ? 3 : 2.5;
     });
 
   // Update edges
@@ -949,18 +945,9 @@ function applyHighlights() {
       return cls;
     });
 
-  // Update labels
-  graphG.select('.labels').selectAll('text')
-    .attr('class', d => {
-      let cls = 'graph-node-label';
-      if (activeSlug) {
-        if (d.slug !== activeSlug && !prereqSet.has(d.slug) && !depSet.has(d.slug)) cls += ' dim';
-      }
-      return cls;
-    });
-
+  // Update node sizing for current zoom
   const t = d3.zoomTransform(graphSvg.node());
-  updateLabels(t.k);
+  resizeNodes(t.k);
 }
 
 function renderGraph() {
