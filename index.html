@@ -252,7 +252,7 @@ async function init() {
     topicByCode[t.code] = t;
   });
   document.getElementById('stats').textContent =
-    `${topics.length} topics · ${topics.filter(t=>t.prereqs===[]).length} roots · ${topics.filter(t=>t.prereqs!==null&&t.prereqs!==[]).length} with dependencies`;
+    `${topics.length} topics · ${topics.filter(t=>t.prereqs_resolved&&t.prereqs_resolved.length===0).length} roots · ${topics.filter(t=>t.prereqs_resolved!==null&&t.prereqs_resolved.length>0).length} with dependencies`;
   loadFilterState();
   render();
 }
@@ -338,14 +338,14 @@ function render() {
   let html = '';
   filtered.forEach(t => {
     const isExpanded = t.slug === expandedSlug;
-    const isRoot = t.prereqs === [];
-    const hasNoDeppos = t.prereqs === null;
+    const isRoot = t.prereqs_resolved && t.prereqs_resolved.length === 0;
+    const hasNoDeps = t.prereqs_resolved === null;
 
     // Prereq badges
     let prereqHtml = '';
     if (isRoot) {
       prereqHtml = '<span class="badge badge-root">root</span>';
-    } else if (hasNoDeppos) {
+    } else if (hasNoDeps) {
       prereqHtml = '<span class="badge badge-unknown">unknown</span>';
     } else if (t.prereqs_resolved && t.prereqs_resolved.length > 0) {
       prereqHtml = '<div class="prereq-list">' + t.prereqs_resolved.map(p =>
@@ -387,7 +387,7 @@ function render() {
             <div class="val"><strong>Position:</strong> ${posHtml}</div>
           </div>
           <div class="detail-section">
-            <h4>⬆️ Prerequisites (${isRoot ? '0' : hasNoDeppos ? '?' : t.prereqs_resolved.length})</h4>
+            <h4>⬆️ Prerequisites (${isRoot ? '0' : hasNoDeps ? '?' : t.prereqs_resolved.length})</h4>
             <div class="val">${prereqHtml}</div>
           </div>
           <div class="detail-section">
