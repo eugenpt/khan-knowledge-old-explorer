@@ -761,7 +761,7 @@ function initGraph() {
     .attr('x2', d => d.x2).attr('y2', d => d.y2)
     .attr('stroke', '#30363d').attr('stroke-width', 0.6);
 
-  // Draw nodes
+  // Draw nodes with hover titles
   const nodeG = graphG.append('g').attr('class', 'nodes');
   nodeG.selectAll('circle').data(graphNodes).join('circle')
     .attr('cx', d => d.x).attr('cy', d => d.y)
@@ -770,24 +770,42 @@ function initGraph() {
     .attr('stroke', 'none').attr('stroke-width', 1)
     .attr('data-slug', d => d.slug)
     .attr('style', 'cursor:pointer')
-    .on('click', (e, d) => { e.stopPropagation(); navigateToTopic(d.slug); });
-
-  // Labels (hidden by default, shown on zoom)
-  graphG.append('g').attr('class', 'labels').selectAll('text')
-    .data(graphNodes).join('text')
-    .attr('x', d => d.x).attr('y', d => d.y + 8)
-    .attr('class', 'graph-node-label')
-    .attr('opacity', 0)
+    .on('click', (e, d) => { e.stopPropagation(); navigateToTopic(d.slug); })
+    .append('title')
     .text(d => d.name);
 
-  // D3 zoom
+  // Helper: wrap text into lines of maxChars
+  function wrapLines(text, maxChars) {
+    const words = text.split(' ');
+    const lines = [];
+    let cur = '';
+    words.forEach(w => {
+      if (cur && (cur + ' ' + w).length > maxChars) { lines.push(cur); cur = w; }
+      else cur = cur ? cur + ' ' + w : w;
+    });
+    if (cur) lines.push(cur);
+    return lines;
+  }
+
+  // Labels group
+  const labelG = graphG.append('g').attr('class', 'labels');
+  labelG.selectAll('text').data(graphNodes).join('text')
+    .attr('x', d => d.x)
+    .attr('y', d => d.y + 8)
+    .attr('class', 'graph-node-label')
+    .attr('text-anchor', 'middle')
+    .attr('opacity', 0)
+    .each(function(d) {
+      // Store full name data on the element
+      d3.select(this).datum(Object.assign({}, d, { _lines: wrapLines(d.name, 22) }));
+    });
+
+  // D3 zoom with tiered labels
   graphZoom = d3.zoom()
     .scaleExtent([0.4, 20])
     .on('zoom', (event) => {
       graphG.attr('transform', event.transform);
-      // Show labels when zoomed in enough (> 2x)
-      const show = event.transform.k > 2.0;
-      graphG.selectAll('.graph-node-label').attr('opacity', show ? 1 : 0);
+      updateLabels(event.transform.k);
     });
 
   graphSvg.call(graphZoom);
@@ -798,6 +816,63 @@ function initGraph() {
   const tx = (W - bbox.width * scale) / 2 - bbox.x * scale;
   const ty = (H - bbox.height * scale) / 2 - bbox.y * scale;
   graphSvg.call(graphZoom.transform, d3.zoomIdentity.translate(tx, ty).scale(scale));
+}
+
+function updateLabels(k) {
+  // Tiered labels:
+  //   k < 1.5  → hidden
+  //   k 1.5-3  → first 2-3 words, truncated
+  //   k 3-6    → first 5-6 words
+  //   k > 6    → full name, multiline (22 char wrap)
+  graphG.select('.labels').selectAll('text').each(function(d) {
+    const el = d3.select(this);
+    if (k < 1.5) {
+      el.attr('opacity', 0);
+      return;
+    }
+    el.attr('opacity', 1);
+    const fullName = d.name;
+    let display = '';
+
+    if (k < 3) {
+      // Short: first 2-3 words, ellipsis
+      const words = fullName.split(' ');
+      display = words.slice(0, Math.min(3, words.length)).join(' ');
+      if (words.length > 3) display += '…';
+      el.selectAll('tspan').remove();
+      el.text(display).attr('dy', null);
+    } else if (k < 6) {
+      // Medium: first 5-6 words
+      const words = fullName.split(' ');
+      display = words.slice(0, Math.min(6, words.length)).join(' ');
+      if (words.length > 6) display += '…';
+      el.selectAll('tspan').remove();
+      el.text(display).attr('dy', null);
+    } else {
+      // Full multiline
+      const lines = d._lines || wrapLines2(fullName, 22);
+      el.selectAll('tspan').remove();
+      el.text(null); // clear text content
+      lines.forEach((line, i) => {
+        el.append('tspan')
+          .attr('x', d.x)
+          .attr('dy', i === 0 ? 0 : '1.2em')
+          .text(line);
+      });
+    }
+  });
+}
+
+function wrapLines2(text, maxChars) {
+  const words = text.split(' ');
+  const lines = [];
+  let cur = '';
+  words.forEach(w => {
+    if (cur && (cur + ' ' + w).length > maxChars) { lines.push(cur); cur = w; }
+    else cur = cur ? cur + ' ' + w : w;
+  });
+  if (cur) lines.push(cur);
+  return lines;
 }
 
 function renderGraph() {
@@ -829,11 +904,8 @@ function renderGraph() {
     .attr('stroke', d => d.slug === highlightedSlug ? '#f0883e' : 'none');
 
   // Update labels
-  graphG.select('.labels').selectAll('text')
-    .attr('opacity', function() {
-      const t = d3.zoomTransform(graphSvg.node());
-      return t.k > 2.0 ? 1 : 0;
-    });
+  const t = d3.zoomTransform(graphSvg.node());
+  updateLabels(t.k);
 }
 
 // Horizontal scroll sync: body-wrap scroll → header-table scrollLeft
