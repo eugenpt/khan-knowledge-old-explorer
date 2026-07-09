@@ -26,7 +26,10 @@ body {
   background: var(--bg);
   color: var(--text);
   line-height: 1.5;
-  min-height: 100vh;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
 }
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
@@ -36,9 +39,7 @@ header {
   background: var(--surface);
   border-bottom: 1px solid var(--border);
   padding: 16px 24px;
-  position: sticky;
-  top: 0;
-  z-index: 50;
+  flex-shrink: 0;
 }
 header h1 { font-size: 18px; font-weight: 600; margin-bottom: 4px; }
 header .stats { font-size: 12px; color: var(--text-muted); }
@@ -51,10 +52,8 @@ header .stats { font-size: 12px; color: var(--text-muted); }
   align-items: center;
   flex-wrap: wrap;
   background: var(--bg);
-  position: sticky;
-  top: 72px;
-  z-index: 49;
   border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
 }
 .toolbar input[type="text"] {
   flex: 1;
@@ -78,9 +77,7 @@ header .stats { font-size: 12px; color: var(--text-muted); }
   background: var(--surface);
   border-bottom: 1px solid var(--border);
   font-size: 13px;
-  position: sticky;
-  top: 120px;
-  z-index: 48;
+  flex-shrink: 0;
 }
 .back-bar.visible { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
 .back-bar .crumb { color: var(--accent); cursor: pointer; }
@@ -89,19 +86,28 @@ header .stats { font-size: 12px; color: var(--text-muted); }
 .back-bar .current { font-weight: 600; color: var(--text); }
 
 /* Table wrapper */
-.table-wrap {
-  overflow-x: auto;
-  margin: 0;
-}
-table {
+.header-table {
   width: 100%;
-  border-collapse: collapse;
+  table-layout: fixed;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 13px;
+  min-width: 700px;
+  flex-shrink: 0;
+}
+.body-wrap {
+  overflow: auto;
+  flex: 1;
+}
+.body-table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: separate;
+  border-spacing: 0;
   font-size: 13px;
   min-width: 700px;
 }
-thead th {
-  position: sticky;
-  top: var(--thead-top, 112px);
+th {
   background: var(--surface);
   color: var(--text-muted);
   font-weight: 600;
@@ -111,7 +117,6 @@ thead th {
   cursor: pointer;
   user-select: none;
   white-space: nowrap;
-  z-index: 47;
 }
 th:hover { color: var(--text); }
 th .sort-arrow { font-size: 10px; margin-left: 4px; opacity: 0.5; }
@@ -123,11 +128,11 @@ tr.row-main { cursor: pointer; transition: background 0.1s; }
 tr.row-main:hover { background: var(--accent-glow); }
 tr.row-main.expanded { background: rgba(88,166,255,0.08); }
 
-.col-code { width: 50px; color: var(--text-muted); font-variant-numeric: tabular-nums; text-align: right; }
-.col-name { font-weight: 500; min-width: 250px; }
-.col-name .slug { display: block; font-size: 11px; color: var(--text-muted); font-weight: 400; margin-top: 2px; }
-
+td { padding: 10px 16px; border-bottom: 1px solid var(--border); vertical-align: top; }
 /* Badges */
+.col-code { color: var(--text-muted); font-variant-numeric: tabular-nums; text-align: right; }
+.col-name { font-weight: 500; }
+.col-name .slug { display: block; font-size: 11px; color: var(--text-muted); font-weight: 400; margin-top: 2px; }
 .badge {
   display: inline-block;
   padding: 2px 8px;
@@ -194,6 +199,7 @@ footer {
   font-size: 11px;
   color: var(--text-muted);
   border-top: 1px solid var(--border);
+  flex-shrink: 0;
 }
 </style>
 </head>
@@ -213,17 +219,34 @@ footer {
   <span id="back-path"></span>
 </div>
 
-<div class="table-wrap">
-  <table>
-    <thead id="thead">
-      <tr>
-        <th class="col-code" data-col="code">#<span class="sort-arrow">▼</span></th>
-        <th class="col-name" data-col="name">Topic<span class="sort-arrow">▼</span></th>
-        <th data-col="prereqs">Prerequisites<span class="sort-arrow">▼</span></th>
-        <th data-col="deps">Depended By<span class="sort-arrow">▼</span></th>
-        <th data-col="pos">Position<span class="sort-arrow">▼</span></th>
-      </tr>
-    </thead>
+<table class="header-table" id="header-table">
+  <colgroup>
+    <col style="width: 60px">
+    <col style="width: auto">
+    <col style="width: 280px">
+    <col style="width: 120px">
+    <col style="width: 110px">
+  </colgroup>
+  <thead id="thead">
+    <tr>
+      <th data-col="code">#<span class="sort-arrow">▼</span></th>
+      <th data-col="name">Topic<span class="sort-arrow">▼</span></th>
+      <th data-col="prereqs">Prerequisites<span class="sort-arrow">▼</span></th>
+      <th data-col="deps">Depended By<span class="sort-arrow">▼</span></th>
+      <th data-col="pos">Position<span class="sort-arrow">▼</span></th>
+    </tr>
+  </thead>
+</table>
+
+<div class="body-wrap" id="body-wrap">
+  <table class="body-table" id="body-table">
+    <colgroup>
+      <col style="width: 60px">
+      <col style="width: auto">
+      <col style="width: 280px">
+      <col style="width: 120px">
+      <col style="width: 110px">
+    </colgroup>
     <tbody id="tbody"></tbody>
   </table>
 </div>
@@ -256,8 +279,6 @@ async function init() {
     `${topics.length} topics · ${topics.filter(t=>t.prereqs_resolved&&t.prereqs_resolved.length===0).length} roots · ${topics.filter(t=>t.prereqs_resolved!==null&&t.prereqs_resolved.length>0).length} with dependencies`;
   loadFilterState();
   render();
-  updateTheadTop();
-  window.addEventListener('resize', updateTheadTop);
 }
 
 // --- Sort ---
@@ -438,18 +459,7 @@ function render() {
     });
   });
 
-  // Adjust thead sticky offset
-  updateTheadTop();
-}
-
-function updateTheadTop() {
-  const header = document.querySelector('header');
-  const toolbar = document.getElementById('toolbar');
-  const bar = document.getElementById('back-bar');
-  const h = (header ? header.offsetHeight : 72)
-          + (toolbar ? toolbar.offsetHeight : 48)
-          + (bar.classList.contains('visible') ? bar.offsetHeight : 0);
-  document.documentElement.style.setProperty('--thead-top', h + 'px');
+  saveFilterState();
 }
 
 function collapseAll() {
@@ -510,7 +520,6 @@ function updateBreadcrumb() {
   const path = document.getElementById('back-path');
   if (navStack.length <= 1) {
     bar.classList.remove('visible');
-    updateTheadTop();
     return;
   }
   bar.classList.add('visible');
@@ -527,8 +536,6 @@ function updateBreadcrumb() {
   path.querySelectorAll('.crumb').forEach(el => {
     el.addEventListener('click', () => goBackTo(el.dataset.nav));
   });
-  // Adjust thead sticky
-  updateTheadTop();
 }
 
 function goBackTo(slug) {
