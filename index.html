@@ -771,8 +771,9 @@ function initGraph() {
   // Clear
   graphSvg.selectAll('*').remove();
 
-  // Background rect to catch events
-  graphSvg.append('rect').attr('width', W).attr('height', H).attr('fill', 'none').attr('pointer-events', 'all');
+  // Background rect to catch events + deselect on empty click
+  graphSvg.append('rect').attr('width', W).attr('height', H).attr('fill', 'none').attr('pointer-events', 'all')
+    .on('click', () => { if (expandedSlug) collapseAll(); });
 
   graphG = graphSvg.append('g');
 
@@ -841,14 +842,14 @@ function initGraph() {
   });
 
   const simulation = d3.forceSimulation(simNodes)
-    .force('link', d3.forceLink(linkData).strength(0.15).distance(40))
-    .force('x', d3.forceX(d => d.ox).strength(0.06))
-    .force('y', d3.forceY(d => d.oy).strength(0.06))
-    .force('collide', d3.forceCollide(16))
-    .force('charge', d3.forceManyBody().strength(-20))
+    .force('link', d3.forceLink(linkData).strength(0.1).distance(60))
+    .force('x', d3.forceX(d => d.ox).strength(0.04))
+    .force('y', d3.forceY(d => d.oy).strength(0.04))
+    .force('collide', d3.forceCollide(24))
+    .force('charge', d3.forceManyBody().strength(-35))
     .stop();
 
-  for (let i = 0; i < 250; i++) simulation.tick();
+  for (let i = 0; i < 300; i++) simulation.tick();
 
   // Update graphNodes — no clamping, let nodes position freely
   simNodes.forEach((sn, i) => {
