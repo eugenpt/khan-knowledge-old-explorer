@@ -1,0 +1,300 @@
+/* Start knowledge map CSS */
+.nodeLabel {
+    display: block;
+    text-align: center;
+    cursor: pointer;
+    line-height: normal;
+}
+
+a.nodeLabel:hover {
+    text-decoration: none;
+}
+
+.node-text {
+    color: white;
+    font-family: "Lucida Grande", "Arial", sans-serif;
+    font-size: 12px;
+    width: 80px;
+    /* Fallback for web browsers that doesn't support RGBa */
+    background: rgb(0, 0, 0) transparent;
+    /* RGBa with 0.5 opacity */
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.nodeLabelFiltered .node-text {
+    color: #444;
+}
+
+.node-icon {
+    display: inline-block;
+}
+
+.map-marker.exercise {
+    display: block;
+}
+
+.nodeLabel.exercise {
+    display: block;
+}
+
+.node-icon.node-complete    { background: url(/web/20190716003305im_/https://cdn.kastatic.org/images/node-complete.png?glove); }   /*! data-uri */
+.node-icon.node-review      { background: url(/web/20190716003305im_/https://cdn.kastatic.org/images/node-review.png?glove); }     /*! data-uri */
+.node-icon.node-suggested   { background: url(/web/20190716003305im_/https://cdn.kastatic.org/images/node-suggested.png?glove); }  /*! data-uri */
+.node-icon.node-not-started { background: url(/web/20190716003305im_/https://cdn.kastatic.org/images/node-not-started.png?glove); }  /*! data-uri */
+
+.nodeLabelFiltered .node-icon.node-complete    { background: url(/web/20190716003305im_/https://cdn.kastatic.org/images/node-complete-faded.png?glove); }   /*! data-uri */
+.nodeLabelFiltered .node-icon.node-review      { background: url(/web/20190716003305im_/https://cdn.kastatic.org/images/node-review-faded.png?glove); }     /*! data-uri */
+.nodeLabelFiltered .node-icon.node-suggested   { background: url(/web/20190716003305im_/https://cdn.kastatic.org/images/node-suggested-faded.png?glove); }   /*! data-uri */
+.nodeLabelFiltered .node-icon.node-not-started { background: url(/web/20190716003305im_/https://cdn.kastatic.org/images/node-not-started-faded.png?glove); }  /*! data-uri */
+
+.zoom10 .map-marker {
+    margin-left: -40px;
+    margin-top: -40px;
+}
+    .zoom10 .map-marker .node-icon {
+        width: 80px;
+        height: 80px;
+    }
+
+.zoom6 .map-marker,
+.zoom7 .map-marker.topic,
+.zoom9 .map-marker {
+    margin-left: -40px;
+    margin-top: -20px;
+}
+.zoom7 .map-marker.exercise {
+    cursor: inherit;
+    margin-left: -5px;
+    margin-top: -5px;
+}
+
+.zoom6 .map-marker .node-icon,
+.zoom7 .map-marker.topic .node-icon,
+.zoom9 .map-marker .node-icon {
+    width: 40px;
+    height: 40px;
+}
+
+.zoom9 .map-marker.exercise .node-icon.node-complete    { background: url(/web/20190716003305im_/https://cdn.kastatic.org/images/node-complete-40.png?glove); }
+.zoom9 .map-marker.exercise .node-icon.node-review      { background: url(/web/20190716003305im_/https://cdn.kastatic.org/images/node-review-40.png?glove); }
+.zoom9 .map-marker.exercise .node-icon.node-suggested   { background: url(/web/20190716003305im_/https://cdn.kastatic.org/images/node-suggested-40.png?glove); }
+.zoom9 .map-marker.exercise .node-icon.node-not-started { background: url(/web/20190716003305im_/https://cdn.kastatic.org/images/node-not-started-40.png?glove); }
+
+.zoom9 .nodeLabelFiltered.exercise .node-icon.node-complete    { background: url(/web/20190716003305im_/https://cdn.kastatic.org/images/node-complete-40-faded.png?glove); }
+.zoom9 .nodeLabelFiltered.exercise .node-icon.node-review      { background: url(/web/20190716003305im_/https://cdn.kastatic.org/images/node-review-40-faded.png?glove); }
+.zoom9 .nodeLabelFiltered.exercise .node-icon.node-suggested   { background: url(/web/20190716003305im_/https://cdn.kastatic.org/images/node-suggested-40-faded.png?glove); }
+.zoom9 .nodeLabelFiltered.exercise .node-icon.node-not-started { background: url(/web/20190716003305im_/https://cdn.kastatic.org/images/node-not-started-40-faded.png?glove); }
+
+.zoom7 .map-marker.exercise .node-icon {
+    width: 10px;
+    height: 10px
+}
+.zoom7 .map-marker.exercise .node-text {
+    display: none;
+}
+
+.zoom7 .map-marker.exercise .node-icon.node-complete    { background: url(/web/20190716003305im_/https://cdn.kastatic.org/images/node-complete-10.png?glove); }
+.zoom7 .map-marker.exercise .node-icon.node-review      { background: url(/web/20190716003305im_/https://cdn.kastatic.org/images/node-review-10.png?glove); }
+.zoom7 .map-marker.exercise .node-icon.node-suggested   { background: url(/web/20190716003305im_/https://cdn.kastatic.org/images/node-suggested-10.png?glove); }
+.zoom7 .map-marker.exercise .node-icon.node-not-started { background: url(/web/20190716003305im_/https://cdn.kastatic.org/images/node-not-started-10.png?glove); }
+
+.zoom7 .nodeLabelFiltered.exercise .node-icon.node-complete    { background: url(/web/20190716003305im_/https://cdn.kastatic.org/images/node-complete-10-faded.png?glove); }
+.zoom7 .nodeLabelFiltered.exercise .node-icon.node-review      { background: url(/web/20190716003305im_/https://cdn.kastatic.org/images/node-review-10-faded.png?glove); }
+.zoom7 .nodeLabelFiltered.exercise .node-icon.node-suggested   { background: url(/web/20190716003305im_/https://cdn.kastatic.org/images/node-suggested-10-faded.png?glove); }
+.zoom7 .nodeLabelFiltered.exercise .node-icon.node-not-started { background: url(/web/20190716003305im_/https://cdn.kastatic.org/images/node-not-started-10-faded.png?glove); }
+
+.zoom8 .map-marker {
+    margin-left: -30px;
+    margin-top: -13px;
+}
+.zoom8 .map-marker .node-text {
+    font-size: 9px;
+    width: 60px;
+}
+.zoom8 .map-marker .node-icon {
+    width: 26px;
+    height: 26px;
+}
+
+.zoom8 .map-marker.exercise .node-icon.node-complete    { background: url(/web/20190716003305im_/https://cdn.kastatic.org/images/node-complete-26.png?glove); }
+.zoom8 .map-marker.exercise .node-icon.node-review      { background: url(/web/20190716003305im_/https://cdn.kastatic.org/images/node-review-26.png?glove); }
+.zoom8 .map-marker.exercise .node-icon.node-suggested   { background: url(/web/20190716003305im_/https://cdn.kastatic.org/images/node-suggested-26.png?glove); }
+.zoom8 .map-marker.exercise .node-icon.node-not-started { background: url(/web/20190716003305im_/https://cdn.kastatic.org/images/node-not-started-26.png?glove); }
+
+.zoom8 .nodeLabelFiltered.exercise .node-icon.node-complete    { background: url(/web/20190716003305im_/https://cdn.kastatic.org/images/node-complete-26-faded.png?glove); }
+.zoom8 .nodeLabelFiltered.exercise .node-icon.node-review      { background: url(/web/20190716003305im_/https://cdn.kastatic.org/images/node-review-26-faded.png?glove); }
+.zoom8 .nodeLabelFiltered.exercise .node-icon.node-suggested   { background: url(/web/20190716003305im_/https://cdn.kastatic.org/images/node-suggested-26-faded.png?glove); }
+.zoom8 .nodeLabelFiltered.exercise .node-icon.node-not-started { background: url(/web/20190716003305im_/https://cdn.kastatic.org/images/node-not-started-26-faded.png?glove); }
+
+.zoom6 .map-marker.exercise {
+    display: none;
+}
+
+.zoom8 .map-marker.topic,
+.zoom9 .map-marker.topic,
+.zoom10 .map-marker.topic {
+    display: none;
+}
+
+.nodeLabelHighlight .node-text {
+    background-color: black;
+}
+
+.creditLabel {
+    color: white;
+    font-size: 10px;
+    margin: 0 2px 2px 0;
+    white-space: nowrap;
+    opacity: 0.5;
+}
+/* End Knowledge Map CSS */
+
+/* Fall back colors? Eg educator, talks & interviews */
+.clearfix {
+  *zoom: 1;
+}
+.clearfix:before,
+.clearfix:after {
+  display: table;
+  content: "";
+  line-height: 0;
+}
+.clearfix:after {
+  clear: both;
+}
+.hide-text {
+  font: 0/0 a;
+  color: transparent;
+  text-shadow: none;
+  background-color: transparent;
+  border: 0;
+}
+.input-block-level {
+  display: block;
+  width: 100%;
+  min-height: 30px;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+#khanType {
+  /* Used to style the topic title on a topic page, eg
+  "Introduction to algebra" on /math/algebra/introduction-to-algebra.
+  Also used for the tutorial title on tutorial landing pages.
+  Not restricted to styling the titles of "Topic" entities. */
+}
+.vertical-shadow {
+  border: 1px solid #ccc;
+  border-bottom: 1px solid #aaa;
+  box-shadow: 0 1px 3px #ccc;
+}
+html.page-container-min-width-zero body,
+html.page-container-min-width-zero #page-container {
+  min-width: 0;
+}
+.nodeLabel {
+  padding-top: 5px;
+}
+.nodeLabel.nodeLabelHighlight {
+  box-shadow: 0 0 10px yellow;
+}
+.nodeLabel.nodeLabelHighlight.nodeLabelFiltered .node-text {
+  color: #fff;
+}
+.athena-map-icon {
+  display: inline-block;
+  position: relative;
+  text-align: center;
+}
+.athena-map-icon .status {
+  left: 0;
+  /* override */
+}
+.zoom9 .athena-map-icon {
+  height: 40px;
+  width: 40px;
+}
+.zoom9 .athena-map-icon .status.exercise-node {
+  background-image: url(/web/20190716003305im_/https://cdn.kastatic.org/images/knowledge-map/knowledge-map-math-40.png);
+  /*! data-uri */
+  background-size: 40px 120px;
+  height: 40px;
+  width: 40px;
+}
+.zoom9 .nodeLabelFiltered .athena-map-icon .status.exercise-node {
+  background-image: url("/web/20190716003305im_/https://cdn.kastatic.org/images/knowledge-map/knowledge-map-math-40-faded.png");
+  /*! data-uri */
+}
+.zoom9 .athena-map-icon .status.exercise-node {
+  margin-top: -17px;
+  /* override */
+}
+.zoom8 .athena-map-icon {
+  height: 26px;
+  width: 26px;
+}
+.zoom8 .athena-map-icon .status.exercise-node {
+  background-image: url(/web/20190716003305im_/https://cdn.kastatic.org/images/knowledge-map/knowledge-map-math-26.png);
+  /*! data-uri */
+  background-size: 26px 78px;
+  height: 26px;
+  width: 26px;
+}
+.zoom8 .nodeLabelFiltered .athena-map-icon .status.exercise-node {
+  background-image: url("/web/20190716003305im_/https://cdn.kastatic.org/images/knowledge-map/knowledge-map-math-26-faded.png");
+  /*! data-uri */
+}
+.zoom8 .athena-map-icon .status.exercise-node {
+  margin-top: -11px;
+  /* override */
+}
+.zoom7 .athena-map-icon {
+  height: 10px;
+  width: 10px;
+}
+.zoom7 .athena-map-icon .status.exercise-node {
+  background-image: url(/web/20190716003305im_/https://cdn.kastatic.org/images/knowledge-map/knowledge-map-math-10.png);
+  /*! data-uri */
+  background-size: 10px 30px;
+  height: 10px;
+  width: 10px;
+}
+.zoom7 .nodeLabelFiltered .athena-map-icon .status.exercise-node {
+  background-image: url("/web/20190716003305im_/https://cdn.kastatic.org/images/knowledge-map/knowledge-map-math-10-faded.png");
+  /*! data-uri */
+}
+.zoom7 .athena-map-icon .status.exercise-node {
+  margin-top: -7px;
+  /* override */
+}
+.zoom7 .nodeLabel.exercise {
+  cursor: inherit;
+}
+.progress-container .progress-item {
+  border-bottom: 1px solid #ddd;
+}
+.progress-container .progress-item-link {
+  color: #005987;
+}
+
+
+/*
+     FILE ARCHIVED ON 00:33:05 Jul 16, 2019 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 10:49:26 Jul 09, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  captures_list: 0.919
+  exclusion.robots: 0.099
+  exclusion.robots.policy: 0.081
+  esindex: 0.011
+  cdx.remote: 47.525
+  LoadShardBlock: 158.225 (3)
+  PetaboxLoader3.resolve: 109.039 (5)
+  PetaboxLoader3.datanode: 53.461 (5)
+  load_resource: 131.378 (2)
+*/
