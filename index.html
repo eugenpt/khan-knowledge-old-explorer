@@ -289,6 +289,7 @@ em.highlight {
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 }
 .graph-node.dim { opacity: 0.12; }
+.graph-node.hidden { display: none; }
 .graph-node.dim .node-rect { opacity: 0.3; }
 .graph-node.highlight-prereq { opacity: 1 !important; }
 .graph-node.highlight-prereq .node-rect { fill: #3fb950 !important; }
@@ -655,6 +656,13 @@ function navigateToTopic(slug) {
   expandTopic(slug, true);
 }
 
+function scrollTableTo(slug) {
+  setTimeout(() => {
+    const row = document.querySelector(`tr.row-main[data-slug="${CSS.escape(slug)}"]`);
+    if (row) row.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }, 100);
+}
+
 // --- Navigation stack ---
 function pushHash(slug) {
   const t = topicBySlug[slug];
@@ -958,7 +966,7 @@ function initGraph() {
     .attr('data-slug', d => d.slug)
     .attr('transform', d => `translate(${d.x},${d.y})`)
     .attr('style', 'cursor:pointer')
-    .on('click', (e, d) => { e.stopPropagation(); navigateToTopic(d.slug); })
+    .on('click', (e, d) => { e.stopPropagation(); navigateToTopic(d.slug); scrollTableTo(d.slug); })
     .on('mouseenter', (e, d) => { hoveredSlug = d.slug; applyHighlights(); })
     .on('mouseleave', () => { hoveredSlug = null; applyHighlights(); });
 
@@ -1090,9 +1098,15 @@ function applyHighlights() {
   }
 
   // Update nodes
+  const hideIsolated = document.getElementById('hide-isolated').checked;
   graphG.select('.nodes').selectAll('.graph-node')
     .attr('class', d => {
       let cls = 'graph-node';
+      // Hide isolates when filter is on
+      if (hideIsolated && d.prereqSlugs.length === 0 && d.depSlugs.length === 0) {
+        cls += ' hidden';
+        return cls;
+      }
       if (activeSlug) {
         if (d.slug === activeSlug) cls += ' highlight-self';
         else if (prereqSet.has(d.slug)) cls += ' highlight-prereq';
